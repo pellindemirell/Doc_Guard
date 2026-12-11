@@ -1,0 +1,33 @@
+1
+00:00:00,380 --> 00:00:04,758
+Bir görüntüyü paylaşmadan önce
+hassas alanları kontrol edin.
+
+2
+00:00:05,380 --> 00:00:07,991
+DocGuard ile kurgusal bir örnek açın.
+
+3
+00:00:10,380 --> 00:00:15,745
+Metin tanıma kimlik, IBAN, telefon ve
+e-posta adaylarını işaretler.
+
+4
+00:00:17,130 --> 00:00:21,676
+Kutuları taşıyın, boyutlandırın
+veya eksik alanları kendiniz ekleyin.
+
+5
+00:00:24,380 --> 00:00:27,420
+Tüm belgeyi gözden geçirin
+ve sonucu onaylayın.
+
+6
+00:00:29,880 --> 00:00:34,382
+Seçtiğiniz pikseller siyaha dönüşür.
+Yeni PNG dosyasını indirin.
+
+7
+00:00:35,880 --> 00:00:40,229
+Kurgusal belgelerle deneyin.
+Kişisel belgeler için yerel modu kullanın.
