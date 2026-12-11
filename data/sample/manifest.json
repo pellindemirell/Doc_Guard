@@ -1,0 +1,2130 @@
+{
+  "version": 1,
+  "seed": 20261201,
+  "samples": [
+    {
+      "sample_id": "sample-01",
+      "title": "Müşteri formu · clean",
+      "image_path": "public/sample-01.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 299,
+              "y1": 279,
+              "x2": 464,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 293,
+              "y1": 359,
+              "x2": 727,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 298,
+              "y1": 439,
+              "x2": 537,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 296,
+              "y1": 518,
+              "x2": 582,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "clean",
+      "seed": 20261201,
+      "split": "development",
+      "public": true
+    },
+    {
+      "sample_id": "sample-02",
+      "title": "Müşteri formu · clean",
+      "image_path": "public/sample-02.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 303,
+              "y1": 279,
+              "x2": 468,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 284,
+              "y1": 359,
+              "x2": 718,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 292,
+              "y1": 439,
+              "x2": 531,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 316,
+              "y1": 518,
+              "x2": 602,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "clean",
+      "seed": 20261202,
+      "split": "development",
+      "public": true
+    },
+    {
+      "sample_id": "sample-03",
+      "title": "Müşteri formu · spaced",
+      "image_path": "public/sample-03.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 286,
+              "y1": 279,
+              "x2": 472,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 295,
+              "y1": 359,
+              "x2": 729,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 303,
+              "y1": 439,
+              "x2": 542,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 301,
+              "y1": 518,
+              "x2": 587,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "spaced",
+      "seed": 20261203,
+      "split": "development",
+      "public": true
+    },
+    {
+      "sample_id": "sample-04",
+      "title": "Müşteri formu · blurred",
+      "image_path": "public/sample-04.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 284,
+              "y1": 279,
+              "x2": 449,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 306,
+              "y1": 359,
+              "x2": 740,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 289,
+              "y1": 439,
+              "x2": 528,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 297,
+              "y1": 518,
+              "x2": 583,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "blurred",
+      "seed": 20261204,
+      "split": "development",
+      "public": true
+    },
+    {
+      "sample_id": "sample-05",
+      "title": "Müşteri formu · low_resolution",
+      "image_path": "public/sample-05.png",
+      "width": 600,
+      "height": 400,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 155,
+              "y1": 139,
+              "x2": 238,
+              "y2": 150
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 142,
+              "y1": 179,
+              "x2": 360,
+              "y2": 190
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 142,
+              "y1": 219,
+              "x2": 262,
+              "y2": 232
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 154,
+              "y1": 259,
+              "x2": 298,
+              "y2": 273
+            }
+          ]
+        }
+      ],
+      "variant": "low_resolution",
+      "seed": 20261205,
+      "split": "development",
+      "public": true
+    },
+    {
+      "sample_id": "sample-06",
+      "title": "Müşteri formu · exif",
+      "image_path": "fixtures/sample-06.jpg",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 288,
+              "y1": 279,
+              "x2": 453,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 301,
+              "y1": 359,
+              "x2": 735,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 304,
+              "y1": 439,
+              "x2": 543,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 306,
+              "y1": 518,
+              "x2": 592,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "exif",
+      "seed": 20261206,
+      "split": "development",
+      "public": false
+    },
+    {
+      "sample_id": "sample-07",
+      "title": "Müşteri formu · rotated",
+      "image_path": "fixtures/sample-07.png",
+      "width": 800,
+      "height": 1200,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 279,
+              "y1": 745,
+              "x2": 299,
+              "y2": 910
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 359,
+              "y1": 473,
+              "x2": 379,
+              "y2": 907
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 439,
+              "y1": 668,
+              "x2": 463,
+              "y2": 907
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 518,
+              "y1": 609,
+              "x2": 546,
+              "y2": 895
+            }
+          ]
+        }
+      ],
+      "variant": "rotated",
+      "seed": 20261207,
+      "split": "development",
+      "public": false
+    },
+    {
+      "sample_id": "sample-08",
+      "title": "Müşteri formu · multiline",
+      "image_path": "fixtures/sample-08.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 294,
+              "y1": 279,
+              "x2": 459,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 286,
+              "y1": 359,
+              "x2": 720,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 307,
+              "y1": 439,
+              "x2": 546,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 304,
+              "y1": 518,
+              "x2": 407,
+              "y2": 539
+            },
+            {
+              "x1": 304,
+              "y1": 553,
+              "x2": 487,
+              "y2": 581
+            }
+          ]
+        }
+      ],
+      "variant": "multiline",
+      "seed": 20261208,
+      "split": "development",
+      "public": false
+    },
+    {
+      "sample_id": "sample-09",
+      "title": "Müşteri formu · punctuation",
+      "image_path": "fixtures/sample-09.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 307,
+              "y1": 279,
+              "x2": 495,
+              "y2": 303
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 310,
+              "y1": 359,
+              "x2": 767,
+              "y2": 383
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 301,
+              "y1": 439,
+              "x2": 563,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 305,
+              "y1": 518,
+              "x2": 614,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "punctuation",
+      "seed": 20261209,
+      "split": "development",
+      "public": false
+    },
+    {
+      "sample_id": "sample-10",
+      "title": "Müşteri formu · negative",
+      "image_path": "fixtures/sample-10.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [],
+      "variant": "negative",
+      "seed": 20261210,
+      "split": "development",
+      "public": false
+    },
+    {
+      "sample_id": "sample-11",
+      "title": "Örnek fatura · clean",
+      "image_path": "fixtures/sample-11.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 293,
+              "y1": 279,
+              "x2": 458,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 290,
+              "y1": 359,
+              "x2": 724,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 302,
+              "y1": 439,
+              "x2": 541,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 302,
+              "y1": 518,
+              "x2": 588,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "clean",
+      "seed": 20261211,
+      "split": "development",
+      "public": false
+    },
+    {
+      "sample_id": "sample-12",
+      "title": "Örnek fatura · clean",
+      "image_path": "fixtures/sample-12.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 303,
+              "y1": 279,
+              "x2": 468,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 302,
+              "y1": 359,
+              "x2": 736,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 290,
+              "y1": 439,
+              "x2": 529,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 294,
+              "y1": 518,
+              "x2": 580,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "clean",
+      "seed": 20261212,
+      "split": "development",
+      "public": false
+    },
+    {
+      "sample_id": "sample-13",
+      "title": "Örnek fatura · spaced",
+      "image_path": "fixtures/sample-13.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 306,
+              "y1": 279,
+              "x2": 492,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 302,
+              "y1": 359,
+              "x2": 736,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 314,
+              "y1": 439,
+              "x2": 553,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 313,
+              "y1": 518,
+              "x2": 599,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "spaced",
+      "seed": 20261213,
+      "split": "development",
+      "public": false
+    },
+    {
+      "sample_id": "sample-14",
+      "title": "Örnek fatura · blurred",
+      "image_path": "fixtures/sample-14.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 303,
+              "y1": 279,
+              "x2": 468,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 305,
+              "y1": 359,
+              "x2": 739,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 288,
+              "y1": 439,
+              "x2": 527,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 286,
+              "y1": 518,
+              "x2": 572,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "blurred",
+      "seed": 20261214,
+      "split": "development",
+      "public": false
+    },
+    {
+      "sample_id": "sample-15",
+      "title": "Örnek fatura · low_resolution",
+      "image_path": "fixtures/sample-15.png",
+      "width": 600,
+      "height": 400,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 145,
+              "y1": 139,
+              "x2": 228,
+              "y2": 150
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 157,
+              "y1": 179,
+              "x2": 375,
+              "y2": 190
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 150,
+              "y1": 219,
+              "x2": 270,
+              "y2": 232
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 158,
+              "y1": 259,
+              "x2": 301,
+              "y2": 273
+            }
+          ]
+        }
+      ],
+      "variant": "low_resolution",
+      "seed": 20261215,
+      "split": "development",
+      "public": false
+    },
+    {
+      "sample_id": "sample-16",
+      "title": "Örnek fatura · exif",
+      "image_path": "fixtures/sample-16.jpg",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 312,
+              "y1": 279,
+              "x2": 477,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 297,
+              "y1": 359,
+              "x2": 731,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 315,
+              "y1": 439,
+              "x2": 554,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 314,
+              "y1": 518,
+              "x2": 600,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "exif",
+      "seed": 20261216,
+      "split": "development",
+      "public": false
+    },
+    {
+      "sample_id": "sample-17",
+      "title": "Örnek fatura · rotated",
+      "image_path": "fixtures/sample-17.png",
+      "width": 800,
+      "height": 1200,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 279,
+              "y1": 730,
+              "x2": 299,
+              "y2": 895
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 359,
+              "y1": 457,
+              "x2": 379,
+              "y2": 891
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 439,
+              "y1": 674,
+              "x2": 463,
+              "y2": 913
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 518,
+              "y1": 612,
+              "x2": 546,
+              "y2": 898
+            }
+          ]
+        }
+      ],
+      "variant": "rotated",
+      "seed": 20261217,
+      "split": "development",
+      "public": false
+    },
+    {
+      "sample_id": "sample-18",
+      "title": "Örnek fatura · multiline",
+      "image_path": "fixtures/sample-18.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 284,
+              "y1": 279,
+              "x2": 449,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 301,
+              "y1": 359,
+              "x2": 735,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 301,
+              "y1": 439,
+              "x2": 540,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 286,
+              "y1": 518,
+              "x2": 389,
+              "y2": 539
+            },
+            {
+              "x1": 286,
+              "y1": 553,
+              "x2": 469,
+              "y2": 581
+            }
+          ]
+        }
+      ],
+      "variant": "multiline",
+      "seed": 20261218,
+      "split": "development",
+      "public": false
+    },
+    {
+      "sample_id": "sample-19",
+      "title": "Örnek fatura · punctuation",
+      "image_path": "fixtures/sample-19.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 306,
+              "y1": 279,
+              "x2": 494,
+              "y2": 303
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 316,
+              "y1": 359,
+              "x2": 773,
+              "y2": 383
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 304,
+              "y1": 439,
+              "x2": 566,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 294,
+              "y1": 518,
+              "x2": 603,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "punctuation",
+      "seed": 20261219,
+      "split": "development",
+      "public": false
+    },
+    {
+      "sample_id": "sample-20",
+      "title": "Örnek fatura · negative",
+      "image_path": "fixtures/sample-20.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [],
+      "variant": "negative",
+      "seed": 20261220,
+      "split": "development",
+      "public": false
+    },
+    {
+      "sample_id": "sample-21",
+      "title": "Destek mesajı · clean",
+      "image_path": "fixtures/sample-21.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 303,
+              "y1": 279,
+              "x2": 468,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 288,
+              "y1": 359,
+              "x2": 722,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 305,
+              "y1": 439,
+              "x2": 544,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 300,
+              "y1": 518,
+              "x2": 586,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "clean",
+      "seed": 20271221,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-22",
+      "title": "Destek mesajı · clean",
+      "image_path": "fixtures/sample-22.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 296,
+              "y1": 279,
+              "x2": 461,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 310,
+              "y1": 359,
+              "x2": 744,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 311,
+              "y1": 439,
+              "x2": 550,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 292,
+              "y1": 518,
+              "x2": 578,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "clean",
+      "seed": 20271222,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-23",
+      "title": "Destek mesajı · spaced",
+      "image_path": "fixtures/sample-23.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 297,
+              "y1": 279,
+              "x2": 483,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 304,
+              "y1": 359,
+              "x2": 738,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 286,
+              "y1": 439,
+              "x2": 525,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 312,
+              "y1": 518,
+              "x2": 598,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "spaced",
+      "seed": 20271223,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-24",
+      "title": "Destek mesajı · blurred",
+      "image_path": "fixtures/sample-24.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 285,
+              "y1": 279,
+              "x2": 450,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 288,
+              "y1": 359,
+              "x2": 722,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 285,
+              "y1": 439,
+              "x2": 524,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 312,
+              "y1": 518,
+              "x2": 598,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "blurred",
+      "seed": 20271224,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-25",
+      "title": "Destek mesajı · low_resolution",
+      "image_path": "fixtures/sample-25.png",
+      "width": 600,
+      "height": 400,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 150,
+              "y1": 139,
+              "x2": 233,
+              "y2": 150
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 151,
+              "y1": 179,
+              "x2": 368,
+              "y2": 190
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 143,
+              "y1": 219,
+              "x2": 263,
+              "y2": 232
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 156,
+              "y1": 259,
+              "x2": 299,
+              "y2": 273
+            }
+          ]
+        }
+      ],
+      "variant": "low_resolution",
+      "seed": 20271225,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-26",
+      "title": "Destek mesajı · exif",
+      "image_path": "fixtures/sample-26.jpg",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 316,
+              "y1": 279,
+              "x2": 481,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 302,
+              "y1": 359,
+              "x2": 736,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 290,
+              "y1": 439,
+              "x2": 529,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 305,
+              "y1": 518,
+              "x2": 591,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "exif",
+      "seed": 20271226,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-27",
+      "title": "Destek mesajı · rotated",
+      "image_path": "fixtures/sample-27.png",
+      "width": 800,
+      "height": 1200,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 279,
+              "y1": 750,
+              "x2": 299,
+              "y2": 915
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 359,
+              "y1": 451,
+              "x2": 379,
+              "y2": 885
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 439,
+              "y1": 650,
+              "x2": 463,
+              "y2": 889
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 518,
+              "y1": 630,
+              "x2": 546,
+              "y2": 916
+            }
+          ]
+        }
+      ],
+      "variant": "rotated",
+      "seed": 20271227,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-28",
+      "title": "Destek mesajı · multiline",
+      "image_path": "fixtures/sample-28.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 312,
+              "y1": 279,
+              "x2": 477,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 297,
+              "y1": 359,
+              "x2": 731,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 294,
+              "y1": 439,
+              "x2": 533,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 300,
+              "y1": 518,
+              "x2": 403,
+              "y2": 539
+            },
+            {
+              "x1": 300,
+              "y1": 553,
+              "x2": 483,
+              "y2": 581
+            }
+          ]
+        }
+      ],
+      "variant": "multiline",
+      "seed": 20271228,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-29",
+      "title": "Destek mesajı · punctuation",
+      "image_path": "fixtures/sample-29.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 308,
+              "y1": 279,
+              "x2": 496,
+              "y2": 303
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 284,
+              "y1": 359,
+              "x2": 741,
+              "y2": 383
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 287,
+              "y1": 439,
+              "x2": 549,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 312,
+              "y1": 518,
+              "x2": 621,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "punctuation",
+      "seed": 20271229,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-30",
+      "title": "Destek mesajı · negative",
+      "image_path": "fixtures/sample-30.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [],
+      "variant": "negative",
+      "seed": 20271230,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-31",
+      "title": "Belge paylaşımı · clean",
+      "image_path": "fixtures/sample-31.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 309,
+              "y1": 279,
+              "x2": 474,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 311,
+              "y1": 359,
+              "x2": 745,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 284,
+              "y1": 439,
+              "x2": 523,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 290,
+              "y1": 518,
+              "x2": 576,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "clean",
+      "seed": 20271231,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-32",
+      "title": "Belge paylaşımı · clean",
+      "image_path": "fixtures/sample-32.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 292,
+              "y1": 279,
+              "x2": 457,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 303,
+              "y1": 359,
+              "x2": 737,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 296,
+              "y1": 439,
+              "x2": 535,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 312,
+              "y1": 518,
+              "x2": 598,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "clean",
+      "seed": 20271232,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-33",
+      "title": "Belge paylaşımı · spaced",
+      "image_path": "fixtures/sample-33.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 301,
+              "y1": 279,
+              "x2": 487,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 288,
+              "y1": 359,
+              "x2": 722,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 294,
+              "y1": 439,
+              "x2": 533,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 307,
+              "y1": 518,
+              "x2": 593,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "spaced",
+      "seed": 20271233,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-34",
+      "title": "Belge paylaşımı · blurred",
+      "image_path": "fixtures/sample-34.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 295,
+              "y1": 279,
+              "x2": 460,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 316,
+              "y1": 359,
+              "x2": 750,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 313,
+              "y1": 439,
+              "x2": 552,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 291,
+              "y1": 518,
+              "x2": 577,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "blurred",
+      "seed": 20271234,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-35",
+      "title": "Belge paylaşımı · low_resolution",
+      "image_path": "fixtures/sample-35.png",
+      "width": 600,
+      "height": 400,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 151,
+              "y1": 139,
+              "x2": 234,
+              "y2": 150
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 147,
+              "y1": 179,
+              "x2": 365,
+              "y2": 190
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 149,
+              "y1": 219,
+              "x2": 269,
+              "y2": 232
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 142,
+              "y1": 259,
+              "x2": 286,
+              "y2": 273
+            }
+          ]
+        }
+      ],
+      "variant": "low_resolution",
+      "seed": 20271235,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-36",
+      "title": "Belge paylaşımı · exif",
+      "image_path": "fixtures/sample-36.jpg",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 307,
+              "y1": 279,
+              "x2": 472,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 315,
+              "y1": 359,
+              "x2": 749,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 290,
+              "y1": 439,
+              "x2": 529,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 292,
+              "y1": 518,
+              "x2": 578,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "exif",
+      "seed": 20271236,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-37",
+      "title": "Belge paylaşımı · rotated",
+      "image_path": "fixtures/sample-37.png",
+      "width": 800,
+      "height": 1200,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 279,
+              "y1": 727,
+              "x2": 299,
+              "y2": 892
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 359,
+              "y1": 463,
+              "x2": 379,
+              "y2": 897
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 439,
+              "y1": 657,
+              "x2": 463,
+              "y2": 896
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 518,
+              "y1": 600,
+              "x2": 546,
+              "y2": 886
+            }
+          ]
+        }
+      ],
+      "variant": "rotated",
+      "seed": 20271237,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-38",
+      "title": "Belge paylaşımı · multiline",
+      "image_path": "fixtures/sample-38.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 295,
+              "y1": 279,
+              "x2": 460,
+              "y2": 299
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 304,
+              "y1": 359,
+              "x2": 738,
+              "y2": 379
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 284,
+              "y1": 439,
+              "x2": 523,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 296,
+              "y1": 518,
+              "x2": 399,
+              "y2": 539
+            },
+            {
+              "x1": 296,
+              "y1": 553,
+              "x2": 479,
+              "y2": 581
+            }
+          ]
+        }
+      ],
+      "variant": "multiline",
+      "seed": 20271238,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-39",
+      "title": "Belge paylaşımı · punctuation",
+      "image_path": "fixtures/sample-39.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 298,
+              "y1": 279,
+              "x2": 486,
+              "y2": 303
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 302,
+              "y1": 359,
+              "x2": 759,
+              "y2": 383
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 314,
+              "y1": 439,
+              "x2": 576,
+              "y2": 463
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 309,
+              "y1": 518,
+              "x2": 618,
+              "y2": 546
+            }
+          ]
+        }
+      ],
+      "variant": "punctuation",
+      "seed": 20271239,
+      "split": "holdout",
+      "public": false
+    },
+    {
+      "sample_id": "sample-40",
+      "title": "Belge paylaşımı · negative",
+      "image_path": "fixtures/sample-40.png",
+      "width": 1200,
+      "height": 800,
+      "expected": [],
+      "variant": "negative",
+      "seed": 20271240,
+      "split": "holdout",
+      "public": false
+    }
+  ]
+}
