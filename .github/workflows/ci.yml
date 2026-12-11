@@ -1,0 +1,65 @@
+name: DocGuard checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.13", "3.14.10"]
+    timeout-minutes: 15
+    env:
+      DOCGUARD_MODE: demo
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+            constraints.txt
+      - name: Install real OCR runtime
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-tur tesseract-ocr-eng
+          tesseract --version
+          tesseract --list-langs
+      - name: Install pinned dependencies
+        run: |
+          python -m pip install -r requirements-dev.txt
+          python -m pip check
+          python -m playwright install --with-deps chromium
+      - name: Match the existing Community Cloud dependency profile
+        if: matrix.python-version == '3.14.10'
+        run: |
+          python -m pip install --only-binary=:all: --no-deps pyarrow==24.0.0
+          python -m pip check
+      - name: Record and assert the tested runtime profile
+        env:
+          EXPECTED_ARROW: ${{ matrix.python-version == '3.14.10' && '24.0.0' || '26.0.1' }}
+        run: |
+          mkdir -p artifacts
+          python -c 'import importlib.metadata as m, json, os, platform; r={"python":platform.python_version(),"streamlit":m.version("streamlit"),"pyarrow":m.version("pyarrow")}; assert r["pyarrow"]==os.environ["EXPECTED_ARROW"]; print(json.dumps(r))' | tee artifacts/runtime-profile.json
+      - name: Compile smoke check
+        run: python -m compileall -q app.py src scripts
+      - name: Unit, real OCR and browser E2E
+        run: python -m pytest -q --junitxml=artifacts/tests.xml
+      - name: Evaluate fixed synthetic holdout
+        run: python scripts/evaluate.py --output-dir artifacts/evaluation
+      - name: Preserve synthetic test results
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: synthetic-test-results-${{ matrix.python-version }}
+          path: artifacts/
+          retention-days: 7
