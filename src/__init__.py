@@ -1,0 +1,1 @@
+"""DocGuard image redaction studio."""
