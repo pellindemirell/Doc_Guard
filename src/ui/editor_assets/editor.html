@@ -1,0 +1,36 @@
+<section class="studio" aria-label="Belge inceleme stüdyosu">
+  <div class="document-panel">
+    <div class="toolbar">
+      <div class="tools" role="group" aria-label="Düzenleme araçları">
+        <button type="button" data-tool="select" aria-pressed="true">Seç ve taşı</button>
+        <button type="button" data-tool="draw" aria-pressed="false">Alan çiz</button>
+      </div>
+      <label class="zoom-label">Yakınlaştır <select class="zoom" aria-label="Yakınlaştır"><option value="100">%100</option><option value="150">%150</option><option value="200">%200</option><option value="75">%75</option></select></label>
+    </div>
+    <div class="viewport">
+      <svg class="canvas" role="img" aria-label="Belge ve düzenlenebilir sansür kutuları" tabindex="0" xmlns="http://www.w3.org/2000/svg">
+        <image class="document-image" x="0" y="0" preserveAspectRatio="none"/>
+        <g class="boxes"></g>
+      </svg>
+    </div>
+    <p class="canvas-help">Alan çiz: sürükleyerek ekleyin. Seç ve taşı: kutuyu veya köşe tutamacını sürükleyin. Tab ile alan seçin; Delete ile silin.</p>
+  </div>
+  <aside class="review-panel" aria-label="Hassas alanlar">
+    <div class="review-heading"><h3>İnceleme alanları</h3><span class="count" aria-live="polite"></span></div>
+    <p class="muted">Değerler listede gösterilmez. Her alanı belge üzerinde kontrol edin.</p>
+    <label class="filter-label">Alan türü <select class="filter" aria-label="Alan türü"><option value="all">Tüm türler</option><option value="tckn">T.C. kimlik</option><option value="iban_tr">TR IBAN</option><option value="phone_tr">Telefon</option><option value="email">E-posta</option><option value="manual">Manuel</option></select></label>
+    <div class="field-list" role="group" aria-label="Tespit listesi"></div>
+    <div class="numeric-editor">
+      <h4>Seçili kutu</h4>
+      <div class="coordinates">
+        <label>X <input name="x" aria-label="Kutu X" type="number" min="0" step="1"/></label>
+        <label>Y <input name="y" aria-label="Kutu Y" type="number" min="0" step="1"/></label>
+        <label>Genişlik <input name="w" aria-label="Kutu genişliği" type="number" min="1" step="1"/></label>
+        <label>Yükseklik <input name="h" aria-label="Kutu yüksekliği" type="number" min="1" step="1"/></label>
+      </div>
+      <div class="numeric-actions"><button type="button" class="apply">Koordinatları uygula</button><button type="button" class="delete">Alanı sil</button></div>
+      <button type="button" class="add-numeric">Sayısal alan ekle</button>
+      <p class="status" role="status" aria-live="polite"></p>
+    </div>
+  </aside>
+</section>
