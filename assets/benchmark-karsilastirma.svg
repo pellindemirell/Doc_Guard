@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">DocGuard OCR karşılaştırması</title><desc id="desc">108 bağımsız sentetik belgede önceki ve güncel OCR: precision yüzde 98,69 ve 100; recall yüzde 78,65 ve 100; F1 yüzde 87,54 ve 100; piksel kapsaması yüzde 76,08 ve 99,90.</desc>
+<style>text{font-family:Arial, sans-serif;fill:#EEF5FF}.metric,.val{font-weight:700}.metric{font-size:22px}.sub{font-size:16px;fill:#C5D1E3}.val{font-size:17px}</style>
+<rect width="1200" height="630" fill="#101A2B"/>
+<text x="48" y="56" font-size="32" font-weight="700">DocGuard | OCR karşılaştırması</text>
+<text x="48" y="91" class="sub">Aynı 108 bağımsız sentetik belge · Aynı referans Windows ortamı</text>
+<rect x="48" y="117" width="16" height="16" rx="3" fill="#899CB6"/><text x="74" y="130" class="sub">Önceki sürüm</text>
+<rect x="222" y="117" width="16" height="16" rx="3" fill="#5EE1BC"/><text x="248" y="130" class="sub">Güncel sürüm</text>
+<line x1="355" y1="179" x2="355" y2="535" stroke="#344762"/><text x="355" y="165" text-anchor="middle" class="sub">%0</text>
+<line x1="530" y1="179" x2="530" y2="535" stroke="#344762"/><text x="530" y="165" text-anchor="middle" class="sub">%25</text>
+<line x1="705" y1="179" x2="705" y2="535" stroke="#344762"/><text x="705" y="165" text-anchor="middle" class="sub">%50</text>
+<line x1="880" y1="179" x2="880" y2="535" stroke="#344762"/><text x="880" y="165" text-anchor="middle" class="sub">%75</text>
+<line x1="1055" y1="179" x2="1055" y2="535" stroke="#344762"/><text x="1055" y="165" text-anchor="middle" class="sub">%100</text>
+<text x="48" y="205" class="metric">Precision</text><text x="48" y="229" class="sub">Doğru işaret oranı</text><rect x="355" y="190" width="690.8299999999999" height="20" rx="4" fill="#899CB6"/><rect x="355" y="219" width="700" height="20" rx="4" fill="#5EE1BC"/><text x="1057.83" y="206" class="val">%98,69</text><text x="1067" y="235" class="val">%100,00</text>
+<text x="48" y="303" class="metric">Recall</text><text x="48" y="327" class="sub">Hassas alanları bulma</text><rect x="355" y="288" width="550.5500000000001" height="20" rx="4" fill="#899CB6"/><rect x="355" y="317" width="700" height="20" rx="4" fill="#5EE1BC"/><text x="917.5500000000001" y="304" class="val">%78,65</text><text x="1067" y="333" class="val">%100,00</text>
+<text x="48" y="401" class="metric">F1</text><text x="48" y="425" class="sub">Precision ve recall dengesi</text><rect x="355" y="386" width="612.7800000000001" height="20" rx="4" fill="#899CB6"/><rect x="355" y="415" width="700" height="20" rx="4" fill="#5EE1BC"/><text x="979.7800000000001" y="402" class="val">%87,54</text><text x="1067" y="431" class="val">%100,00</text>
+<text x="48" y="499" class="metric">Piksel kapsaması</text><text x="48" y="523" class="sub">Hassas piksellerin kapanma oranı</text><rect x="355" y="484" width="532.56" height="20" rx="4" fill="#899CB6"/><rect x="355" y="513" width="699.3000000000001" height="20" rx="4" fill="#5EE1BC"/><text x="899.56" y="500" class="val">%76,08</text><text x="1066.3000000000002" y="529" class="val">%99,90</text>
+<text x="48" y="574" class="sub">P95: 0,572 → 2,920 sn · Fazla sansür: %18,59 → %21,04</text>
+<text x="48" y="603" class="sub">Sonuçlar kurgusal belgelere aittir. Gerçek belgelerde insan incelemesi gerekir.</text>
+</svg>

@@ -1,0 +1,7687 @@
+{
+  "schema": 1,
+  "seed_policy": "2026120200 development; 2026129900 evaluation",
+  "matching": "unchanged scripts.evaluate.score; kind and union IoU >= 0.5",
+  "samples": [
+    {
+      "id": "development-000",
+      "split": "development",
+      "family": "practice-row-00",
+      "group": "normal",
+      "seed": 2026120200,
+      "path": "development/development-000.png",
+      "sha256": "e91fddd6d121dfe2e0cc125517942f74c2a1094c779317a0ed8e57442807a128",
+      "width": 1200,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 245,
+              "x2": 506,
+              "y2": 265
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 380,
+              "x2": 789,
+              "y2": 400
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 515,
+              "x2": 582,
+              "y2": 539
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 649,
+              "x2": 730,
+              "y2": 677
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-001",
+      "split": "development",
+      "family": "practice-row-00",
+      "group": "rotated",
+      "seed": 2026120201,
+      "path": "development/development-001.png",
+      "sha256": "f9dacf8a73176d736078930fbe096f7b7e8d6be77b86f965ac04596a12503890",
+      "width": 900,
+      "height": 1200,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 245,
+              "y1": 694,
+              "x2": 265,
+              "y2": 870
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 380,
+              "y1": 411,
+              "x2": 400,
+              "y2": 870
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 515,
+              "y1": 618,
+              "x2": 539,
+              "y2": 870
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 649,
+              "y1": 470,
+              "x2": 677,
+              "y2": 870
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-002",
+      "split": "development",
+      "family": "practice-row-00",
+      "group": "skewed",
+      "seed": 2026120202,
+      "path": "development/development-002.png",
+      "sha256": "b3aad34925f6592597a961ae1463bc9a6c9a7fd725b2246e1da84b1b202f9a74",
+      "width": 1200,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 323,
+              "y1": 248,
+              "x2": 500,
+              "y2": 275
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 327,
+              "y1": 373,
+              "x2": 788,
+              "y2": 410
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 332,
+              "y1": 515,
+              "x2": 586,
+              "y2": 549
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 337,
+              "y1": 644,
+              "x2": 738,
+              "y2": 687
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-003",
+      "split": "development",
+      "family": "practice-row-00",
+      "group": "blurred",
+      "seed": 2026120203,
+      "path": "development/development-003.png",
+      "sha256": "78cf2e19bc69d376426ad189ec51ea975f27b53936a191b008fdad7f2f766285",
+      "width": 1200,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 245,
+              "x2": 506,
+              "y2": 265
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 380,
+              "x2": 789,
+              "y2": 400
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 515,
+              "x2": 582,
+              "y2": 539
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 649,
+              "x2": 730,
+              "y2": 677
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-004",
+      "split": "development",
+      "family": "practice-row-00",
+      "group": "low_resolution",
+      "seed": 2026120204,
+      "path": "development/development-004.png",
+      "sha256": "a522de74b49b1944b1653ec15b8487485bda5666319ab81ccfbf11e02bfbe5b1",
+      "width": 540,
+      "height": 405,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 148,
+              "y1": 110,
+              "x2": 228,
+              "y2": 120
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 148,
+              "y1": 171,
+              "x2": 356,
+              "y2": 180
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 148,
+              "y1": 231,
+              "x2": 262,
+              "y2": 243
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 148,
+              "y1": 292,
+              "x2": 329,
+              "y2": 305
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-005",
+      "split": "development",
+      "family": "practice-row-00",
+      "group": "low_contrast",
+      "seed": 2026120205,
+      "path": "development/development-005.png",
+      "sha256": "65249b1bf47afd834059f2495134c6dac523db32a62d140d0bcfafd95f2e9fe3",
+      "width": 1200,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 245,
+              "x2": 506,
+              "y2": 265
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 380,
+              "x2": 789,
+              "y2": 400
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 515,
+              "x2": 582,
+              "y2": 539
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 649,
+              "x2": 730,
+              "y2": 677
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-006",
+      "split": "development",
+      "family": "practice-row-00",
+      "group": "jpeg",
+      "seed": 2026120206,
+      "path": "development/development-006.jpg",
+      "sha256": "06683c7943020a3e660d7815fc5a4c3c67e80c75b5b0b09b4dfedef6a2ebf6a7",
+      "width": 1200,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 245,
+              "x2": 506,
+              "y2": 265
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 380,
+              "x2": 789,
+              "y2": 400
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 515,
+              "x2": 582,
+              "y2": 539
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 649,
+              "x2": 730,
+              "y2": 677
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-007",
+      "split": "development",
+      "family": "practice-row-00",
+      "group": "multiline",
+      "seed": 2026120207,
+      "path": "development/development-007.png",
+      "sha256": "bc020ac28002cee5df0ba1f80f0173bdc15698d6106788f0afd69cbf9d474d4c",
+      "width": 1200,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 245,
+              "x2": 506,
+              "y2": 265
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 380,
+              "x2": 608,
+              "y2": 400
+            },
+            {
+              "x1": 330,
+              "y1": 422,
+              "x2": 504,
+              "y2": 442
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 515,
+              "x2": 582,
+              "y2": 539
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 330,
+              "y1": 649,
+              "x2": 538,
+              "y2": 677
+            },
+            {
+              "x1": 330,
+              "y1": 691,
+              "x2": 522,
+              "y2": 719
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-008",
+      "split": "development",
+      "family": "practice-row-00",
+      "group": "negative",
+      "seed": 2026120208,
+      "path": "development/development-008.png",
+      "sha256": "fa03f09984a501bf9765cd7c424a9dbfc060af59353740d7fdc6bb6b424e1e35",
+      "width": 1200,
+      "height": 900,
+      "expected": []
+    },
+    {
+      "id": "development-009",
+      "split": "development",
+      "family": "practice-row-01",
+      "group": "normal",
+      "seed": 2026120209,
+      "path": "development/development-009.png",
+      "sha256": "f4d0e6eca291332b2f4c5713b196536a01b43d0ee3e290f16d6cc8919a843285",
+      "width": 1240,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 245,
+              "x2": 520,
+              "y2": 266
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 380,
+              "x2": 823,
+              "y2": 401
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 515,
+              "x2": 604,
+              "y2": 541
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 649,
+              "x2": 747,
+              "y2": 678
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-010",
+      "split": "development",
+      "family": "practice-row-01",
+      "group": "rotated",
+      "seed": 2026120210,
+      "path": "development/development-010.png",
+      "sha256": "0d3891676d5ba8a566b41d0aa7fc20de53f183159c4810b2bcadd9ceff31526a",
+      "width": 1240,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 720,
+              "y1": 634,
+              "x2": 907,
+              "y2": 655
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 417,
+              "y1": 499,
+              "x2": 907,
+              "y2": 520
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 636,
+              "y1": 359,
+              "x2": 907,
+              "y2": 385
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 493,
+              "y1": 222,
+              "x2": 907,
+              "y2": 251
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-011",
+      "split": "development",
+      "family": "practice-row-01",
+      "group": "skewed",
+      "seed": 2026120211,
+      "path": "development/development-011.png",
+      "sha256": "0417a0751fbb3a0f515f8190bb8b41eb97e9d7a4fecd0d30cffc59f185877923",
+      "width": 1240,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 343,
+              "y1": 230,
+              "x2": 531,
+              "y2": 262
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 335,
+              "y1": 365,
+              "x2": 827,
+              "y2": 412
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 328,
+              "y1": 499,
+              "x2": 601,
+              "y2": 541
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 321,
+              "y1": 633,
+              "x2": 737,
+              "y2": 685
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-012",
+      "split": "development",
+      "family": "practice-row-01",
+      "group": "blurred",
+      "seed": 2026120212,
+      "path": "development/development-012.png",
+      "sha256": "4565eb029bc878ea65e43eba86eec4d0a0588fb4698f5df7103278500f1b3378",
+      "width": 1240,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 245,
+              "x2": 520,
+              "y2": 266
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 380,
+              "x2": 823,
+              "y2": 401
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 515,
+              "x2": 604,
+              "y2": 541
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 649,
+              "x2": 747,
+              "y2": 678
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-013",
+      "split": "development",
+      "family": "practice-row-01",
+      "group": "low_resolution",
+      "seed": 2026120213,
+      "path": "development/development-013.png",
+      "sha256": "5f06b64d6aab42da8613f1969a761c33faec7cc5830297dbf5a9c60ab65a08ab",
+      "width": 558,
+      "height": 405,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 149,
+              "y1": 110,
+              "x2": 234,
+              "y2": 120
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 149,
+              "y1": 171,
+              "x2": 371,
+              "y2": 181
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 149,
+              "y1": 231,
+              "x2": 272,
+              "y2": 244
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 149,
+              "y1": 292,
+              "x2": 337,
+              "y2": 306
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-014",
+      "split": "development",
+      "family": "practice-row-01",
+      "group": "low_contrast",
+      "seed": 2026120214,
+      "path": "development/development-014.png",
+      "sha256": "6891dfd0b00923dcb2f17e8a57364165447f908ba5b94d4ff17651f1e478526f",
+      "width": 1240,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 245,
+              "x2": 520,
+              "y2": 266
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 380,
+              "x2": 823,
+              "y2": 401
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 515,
+              "x2": 604,
+              "y2": 541
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 649,
+              "x2": 747,
+              "y2": 678
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-015",
+      "split": "development",
+      "family": "practice-row-01",
+      "group": "jpeg",
+      "seed": 2026120215,
+      "path": "development/development-015.jpg",
+      "sha256": "802a1445d915362a29da3fa1399c54e40c81161d2404d2c681929dc2580432f2",
+      "width": 1240,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 245,
+              "x2": 520,
+              "y2": 266
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 380,
+              "x2": 823,
+              "y2": 401
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 515,
+              "x2": 604,
+              "y2": 541
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 649,
+              "x2": 747,
+              "y2": 678
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-016",
+      "split": "development",
+      "family": "practice-row-01",
+      "group": "multiline",
+      "seed": 2026120216,
+      "path": "development/development-016.png",
+      "sha256": "4bd4eb3bbff77b9b6a6f3ff1d080351dbf2a69941cd9e98a44279df95117505c",
+      "width": 1240,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 245,
+              "x2": 520,
+              "y2": 266
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 380,
+              "x2": 629,
+              "y2": 401
+            },
+            {
+              "x1": 333,
+              "y1": 422,
+              "x2": 519,
+              "y2": 443
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 515,
+              "x2": 604,
+              "y2": 541
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 333,
+              "y1": 649,
+              "x2": 550,
+              "y2": 678
+            },
+            {
+              "x1": 333,
+              "y1": 691,
+              "x2": 530,
+              "y2": 720
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-017",
+      "split": "development",
+      "family": "practice-row-01",
+      "group": "negative",
+      "seed": 2026120217,
+      "path": "development/development-017.png",
+      "sha256": "8276cc775767b4be86a8e0d3d9793fac997035e135aef6a6a1102eb7201d2467",
+      "width": 1240,
+      "height": 900,
+      "expected": []
+    },
+    {
+      "id": "development-018",
+      "split": "development",
+      "family": "practice-row-02",
+      "group": "normal",
+      "seed": 2026120218,
+      "path": "development/development-018.png",
+      "sha256": "cbea6340b36184c2a664ba8b61e68c30475c18ec812a50db44281a7d25b2d94d",
+      "width": 1280,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 246,
+              "x2": 523,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 381,
+              "x2": 828,
+              "y2": 403
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 516,
+              "x2": 607,
+              "y2": 543
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 650,
+              "x2": 761,
+              "y2": 680
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-019",
+      "split": "development",
+      "family": "practice-row-02",
+      "group": "rotated",
+      "seed": 2026120219,
+      "path": "development/development-019.png",
+      "sha256": "f7d08df448499153f424806c501c648759831203c8a68d103e6fbabcd01f74e1",
+      "width": 900,
+      "height": 1280,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 632,
+              "y1": 336,
+              "x2": 654,
+              "y2": 523
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 497,
+              "y1": 336,
+              "x2": 519,
+              "y2": 828
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 357,
+              "y1": 336,
+              "x2": 384,
+              "y2": 607
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 220,
+              "y1": 336,
+              "x2": 250,
+              "y2": 761
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-020",
+      "split": "development",
+      "family": "practice-row-02",
+      "group": "skewed",
+      "seed": 2026120220,
+      "path": "development/development-020.png",
+      "sha256": "31170c739389fb8ea8c0377a9023558cff8be2e694f88100fd69175940ce53f6",
+      "width": 1280,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 322,
+              "y1": 254,
+              "x2": 511,
+              "y2": 290
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 331,
+              "y1": 368,
+              "x2": 825,
+              "y2": 425
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 341,
+              "y1": 518,
+              "x2": 614,
+              "y2": 564
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 350,
+              "y1": 641,
+              "x2": 777,
+              "y2": 701
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-021",
+      "split": "development",
+      "family": "practice-row-02",
+      "group": "blurred",
+      "seed": 2026120221,
+      "path": "development/development-021.png",
+      "sha256": "4c41e390dbf83cc9a5ca1741949e651ae44adce10b4d3ba4e06d3f1cb408bd08",
+      "width": 1280,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 246,
+              "x2": 523,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 381,
+              "x2": 828,
+              "y2": 403
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 516,
+              "x2": 607,
+              "y2": 543
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 650,
+              "x2": 761,
+              "y2": 680
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-022",
+      "split": "development",
+      "family": "practice-row-02",
+      "group": "low_resolution",
+      "seed": 2026120222,
+      "path": "development/development-022.png",
+      "sha256": "81a5148264c847e20f22ce17924acdf2fe0320c727c6fe7572bf2b9556db2ee2",
+      "width": 576,
+      "height": 405,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 151,
+              "y1": 110,
+              "x2": 236,
+              "y2": 121
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 151,
+              "y1": 171,
+              "x2": 373,
+              "y2": 182
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 151,
+              "y1": 232,
+              "x2": 274,
+              "y2": 245
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 151,
+              "y1": 292,
+              "x2": 343,
+              "y2": 306
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-023",
+      "split": "development",
+      "family": "practice-row-02",
+      "group": "low_contrast",
+      "seed": 2026120223,
+      "path": "development/development-023.png",
+      "sha256": "3e5c87f48cc3a722dc5d3d3de75e642440d166af8bad41d2958c1c207eef5412",
+      "width": 1280,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 246,
+              "x2": 523,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 381,
+              "x2": 828,
+              "y2": 403
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 516,
+              "x2": 607,
+              "y2": 543
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 650,
+              "x2": 761,
+              "y2": 680
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-024",
+      "split": "development",
+      "family": "practice-row-02",
+      "group": "jpeg",
+      "seed": 2026120224,
+      "path": "development/development-024.jpg",
+      "sha256": "58ff3abf3b90401af7389c1315651f74b4bc07e6a9c2f78d0bf0244968d04e87",
+      "width": 1280,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 246,
+              "x2": 523,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 381,
+              "x2": 828,
+              "y2": 403
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 516,
+              "x2": 607,
+              "y2": 543
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 650,
+              "x2": 761,
+              "y2": 680
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-025",
+      "split": "development",
+      "family": "practice-row-02",
+      "group": "multiline",
+      "seed": 2026120225,
+      "path": "development/development-025.png",
+      "sha256": "98ed15ab9564d1612aa14b63323438849211f48aaa28b351a80e05c5ec188b07",
+      "width": 1280,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 246,
+              "x2": 523,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 381,
+              "x2": 634,
+              "y2": 403
+            },
+            {
+              "x1": 336,
+              "y1": 423,
+              "x2": 522,
+              "y2": 445
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 516,
+              "x2": 607,
+              "y2": 543
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 650,
+              "x2": 557,
+              "y2": 680
+            },
+            {
+              "x1": 336,
+              "y1": 692,
+              "x2": 540,
+              "y2": 722
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-026",
+      "split": "development",
+      "family": "practice-row-02",
+      "group": "negative",
+      "seed": 2026120226,
+      "path": "development/development-026.png",
+      "sha256": "14b587e968d71753329d2065667f545e36c19f25ed153059d81b1fd28e1d8f64",
+      "width": 1280,
+      "height": 900,
+      "expected": []
+    },
+    {
+      "id": "development-027",
+      "split": "development",
+      "family": "practice-row-03",
+      "group": "normal",
+      "seed": 2026120227,
+      "path": "development/development-027.png",
+      "sha256": "9d109ad8c9a186bb3e0a2a1ceac57e4b134967c3de15deb1af906b13b4a5778d",
+      "width": 1320,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 245,
+              "x2": 515,
+              "y2": 265
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 380,
+              "x2": 798,
+              "y2": 400
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 515,
+              "x2": 591,
+              "y2": 539
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 649,
+              "x2": 739,
+              "y2": 677
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-028",
+      "split": "development",
+      "family": "practice-row-03",
+      "group": "rotated",
+      "seed": 2026120228,
+      "path": "development/development-028.png",
+      "sha256": "c809eb3b4193c086ebd9c83d18c89de9fd1e0650a98f02334319feb5b4e09805",
+      "width": 900,
+      "height": 1320,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 245,
+              "y1": 805,
+              "x2": 265,
+              "y2": 981
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 380,
+              "y1": 522,
+              "x2": 400,
+              "y2": 981
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 515,
+              "y1": 729,
+              "x2": 539,
+              "y2": 981
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 649,
+              "y1": 581,
+              "x2": 677,
+              "y2": 981
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-029",
+      "split": "development",
+      "family": "practice-row-03",
+      "group": "skewed",
+      "seed": 2026120229,
+      "path": "development/development-029.png",
+      "sha256": "27b8bfdcb4d4c1d40865cc92f97c353cbab25fbdf8b90398a897cd2eb32fb393",
+      "width": 1320,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 345,
+              "y1": 233,
+              "x2": 523,
+              "y2": 261
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 340,
+              "y1": 368,
+              "x2": 801,
+              "y2": 405
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 336,
+              "y1": 503,
+              "x2": 589,
+              "y2": 537
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 331,
+              "y1": 637,
+              "x2": 733,
+              "y2": 680
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-030",
+      "split": "development",
+      "family": "practice-row-03",
+      "group": "blurred",
+      "seed": 2026120230,
+      "path": "development/development-030.png",
+      "sha256": "009be341135057d1fd1764630998f3f0dc8fc67552232237577cd332f42031f5",
+      "width": 1320,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 245,
+              "x2": 515,
+              "y2": 265
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 380,
+              "x2": 798,
+              "y2": 400
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 515,
+              "x2": 591,
+              "y2": 539
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 649,
+              "x2": 739,
+              "y2": 677
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-031",
+      "split": "development",
+      "family": "practice-row-03",
+      "group": "low_resolution",
+      "seed": 2026120231,
+      "path": "development/development-031.png",
+      "sha256": "a1b3685604ec8b22d073ac9bd6dc8251252ec6c8108ff2acbf523f6248a0c46f",
+      "width": 594,
+      "height": 405,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 152,
+              "y1": 110,
+              "x2": 232,
+              "y2": 120
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 152,
+              "y1": 171,
+              "x2": 360,
+              "y2": 180
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 152,
+              "y1": 231,
+              "x2": 266,
+              "y2": 243
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 152,
+              "y1": 292,
+              "x2": 333,
+              "y2": 305
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-032",
+      "split": "development",
+      "family": "practice-row-03",
+      "group": "low_contrast",
+      "seed": 2026120232,
+      "path": "development/development-032.png",
+      "sha256": "0af3f24e64bf31e8b9d70b5459ea7603a77b3db877eb0bbebb47a14df795d840",
+      "width": 1320,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 245,
+              "x2": 515,
+              "y2": 265
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 380,
+              "x2": 798,
+              "y2": 400
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 515,
+              "x2": 591,
+              "y2": 539
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 649,
+              "x2": 739,
+              "y2": 677
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-033",
+      "split": "development",
+      "family": "practice-row-03",
+      "group": "jpeg",
+      "seed": 2026120233,
+      "path": "development/development-033.jpg",
+      "sha256": "3a1a5cf25b3a38bac5ed34cd6c8d9aea16d79476639434945a85826adc7d3046",
+      "width": 1320,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 245,
+              "x2": 515,
+              "y2": 265
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 380,
+              "x2": 798,
+              "y2": 400
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 515,
+              "x2": 591,
+              "y2": 539
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 649,
+              "x2": 739,
+              "y2": 677
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-034",
+      "split": "development",
+      "family": "practice-row-03",
+      "group": "multiline",
+      "seed": 2026120234,
+      "path": "development/development-034.png",
+      "sha256": "33447970b11da6af1b5dc462fa0ad3d5e10863cfeadfc65c97118a8bb0172cca",
+      "width": 1320,
+      "height": 900,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 245,
+              "x2": 515,
+              "y2": 265
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 380,
+              "x2": 617,
+              "y2": 400
+            },
+            {
+              "x1": 339,
+              "y1": 422,
+              "x2": 513,
+              "y2": 442
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 515,
+              "x2": 591,
+              "y2": 539
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 339,
+              "y1": 649,
+              "x2": 547,
+              "y2": 677
+            },
+            {
+              "x1": 339,
+              "y1": 691,
+              "x2": 531,
+              "y2": 719
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development-035",
+      "split": "development",
+      "family": "practice-row-03",
+      "group": "negative",
+      "seed": 2026120235,
+      "path": "development/development-035.png",
+      "sha256": "8aa0a30d628fac08c0f9a0367934259114faa1506ba3d4ed011a93a0b4ea8959",
+      "width": 1320,
+      "height": 900,
+      "expected": []
+    },
+    {
+      "id": "evaluation-000",
+      "split": "evaluation",
+      "family": "dossier-stack-00",
+      "group": "normal",
+      "seed": 2026129900,
+      "path": "evaluation/evaluation-000.png",
+      "sha256": "6d6e768d7aac685160eb988d1e86826284535ebbb341b2f5606f6bc4d7f001fc",
+      "width": 1360,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 246,
+              "x2": 325,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 386,
+              "x2": 630,
+              "y2": 408
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 526,
+              "x2": 409,
+              "y2": 553
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 665,
+              "x2": 553,
+              "y2": 695
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-001",
+      "split": "evaluation",
+      "family": "dossier-stack-00",
+      "group": "rotated",
+      "seed": 2026129901,
+      "path": "evaluation/evaluation-001.png",
+      "sha256": "756e68fc55e8624542733126e474586cf8226877a8e7d3205c12c49ebd80684c",
+      "width": 1040,
+      "height": 1360,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 246,
+              "y1": 1035,
+              "x2": 268,
+              "y2": 1222
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 386,
+              "y1": 730,
+              "x2": 408,
+              "y2": 1222
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 526,
+              "y1": 951,
+              "x2": 553,
+              "y2": 1222
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 665,
+              "y1": 807,
+              "x2": 695,
+              "y2": 1222
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-002",
+      "split": "evaluation",
+      "family": "dossier-stack-00",
+      "group": "skewed",
+      "seed": 2026129902,
+      "path": "evaluation/evaluation-002.png",
+      "sha256": "18e72e65ac40dc635ae52254dbcb532a89f74bfdf6fe35737215fe46e36f7ec6",
+      "width": 1360,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 128,
+              "y1": 258,
+              "x2": 317,
+              "y2": 288
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 133,
+              "y1": 387,
+              "x2": 627,
+              "y2": 427
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 535,
+              "x2": 411,
+              "y2": 572
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 143,
+              "y1": 669,
+              "x2": 560,
+              "y2": 714
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-003",
+      "split": "evaluation",
+      "family": "dossier-stack-00",
+      "group": "blurred",
+      "seed": 2026129903,
+      "path": "evaluation/evaluation-003.png",
+      "sha256": "750e4df5f21c8c7a52d2e153ad8048756a074729d6f96dd11549e61faa37853a",
+      "width": 1360,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 246,
+              "x2": 325,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 386,
+              "x2": 630,
+              "y2": 408
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 526,
+              "x2": 409,
+              "y2": 553
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 665,
+              "x2": 553,
+              "y2": 695
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-004",
+      "split": "evaluation",
+      "family": "dossier-stack-00",
+      "group": "low_resolution",
+      "seed": 2026129904,
+      "path": "evaluation/evaluation-004.png",
+      "sha256": "dff98577c7cf7f67d10f1ce2aa69bcbbc15cecee68aa08de82639bd93d4b7c1d",
+      "width": 612,
+      "height": 468,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 62,
+              "y1": 110,
+              "x2": 147,
+              "y2": 121
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 62,
+              "y1": 173,
+              "x2": 284,
+              "y2": 184
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 62,
+              "y1": 236,
+              "x2": 185,
+              "y2": 249
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 62,
+              "y1": 299,
+              "x2": 249,
+              "y2": 313
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-005",
+      "split": "evaluation",
+      "family": "dossier-stack-00",
+      "group": "low_contrast",
+      "seed": 2026129905,
+      "path": "evaluation/evaluation-005.png",
+      "sha256": "a9c79d655dd83ea0b7c4c52c3a1fd8f3cf902b087b281a0aeba465aa59c0575e",
+      "width": 1360,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 246,
+              "x2": 325,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 386,
+              "x2": 630,
+              "y2": 408
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 526,
+              "x2": 409,
+              "y2": 553
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 665,
+              "x2": 553,
+              "y2": 695
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-006",
+      "split": "evaluation",
+      "family": "dossier-stack-00",
+      "group": "jpeg",
+      "seed": 2026129906,
+      "path": "evaluation/evaluation-006.jpg",
+      "sha256": "cde0488e6b80d229abc3c77b6d694bb4d784ab8b82a09560dda11c6d03a64fc4",
+      "width": 1360,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 246,
+              "x2": 325,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 386,
+              "x2": 630,
+              "y2": 408
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 526,
+              "x2": 409,
+              "y2": 553
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 665,
+              "x2": 553,
+              "y2": 695
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-007",
+      "split": "evaluation",
+      "family": "dossier-stack-00",
+      "group": "multiline",
+      "seed": 2026129907,
+      "path": "evaluation/evaluation-007.png",
+      "sha256": "d00569bc957c4c7de2fa5bf20750e2feaffa1b8375ff6838c13b4a22ceaa0a8b",
+      "width": 1360,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 246,
+              "x2": 325,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 386,
+              "x2": 436,
+              "y2": 408
+            },
+            {
+              "x1": 138,
+              "y1": 428,
+              "x2": 324,
+              "y2": 450
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 526,
+              "x2": 409,
+              "y2": 553
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 138,
+              "y1": 665,
+              "x2": 349,
+              "y2": 688
+            },
+            {
+              "x1": 138,
+              "y1": 707,
+              "x2": 342,
+              "y2": 737
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-008",
+      "split": "evaluation",
+      "family": "dossier-stack-00",
+      "group": "negative",
+      "seed": 2026129908,
+      "path": "evaluation/evaluation-008.png",
+      "sha256": "5169a5d6cb1a081231db1da94bb75ec6748a72bd42831d35be28b5681859c6a5",
+      "width": 1360,
+      "height": 1040,
+      "expected": []
+    },
+    {
+      "id": "evaluation-009",
+      "split": "evaluation",
+      "family": "dossier-stack-01",
+      "group": "normal",
+      "seed": 2026129909,
+      "path": "evaluation/evaluation-009.png",
+      "sha256": "75ed02912dff500719bc4121c8cdd86264506355b1cea0f63a83db86c03d6a5d",
+      "width": 1384,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 247,
+              "x2": 366,
+              "y2": 269
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 387,
+              "x2": 684,
+              "y2": 409
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 527,
+              "x2": 452,
+              "y2": 554
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 666,
+              "x2": 600,
+              "y2": 696
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-010",
+      "split": "evaluation",
+      "family": "dossier-stack-01",
+      "group": "rotated",
+      "seed": 2026129910,
+      "path": "evaluation/evaluation-010.png",
+      "sha256": "2386dc07cee64f603b9c3430281ed9b9ebf50fbabe4d85c087d8c045672d7f1a",
+      "width": 1384,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 1018,
+              "y1": 771,
+              "x2": 1216,
+              "y2": 793
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 700,
+              "y1": 631,
+              "x2": 1216,
+              "y2": 653
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 932,
+              "y1": 486,
+              "x2": 1216,
+              "y2": 513
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 784,
+              "y1": 344,
+              "x2": 1216,
+              "y2": 374
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-011",
+      "split": "evaluation",
+      "family": "dossier-stack-01",
+      "group": "skewed",
+      "seed": 2026129911,
+      "path": "evaluation/evaluation-011.png",
+      "sha256": "d94320ea3da56b31ce633ba9433b1e8981979c786fd7303212e99b718caf0415",
+      "width": 1384,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 181,
+              "y1": 219,
+              "x2": 381,
+              "y2": 253
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 174,
+              "y1": 359,
+              "x2": 691,
+              "y2": 409
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 166,
+              "y1": 499,
+              "x2": 452,
+              "y2": 542
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 159,
+              "y1": 638,
+              "x2": 593,
+              "y2": 691
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-012",
+      "split": "evaluation",
+      "family": "dossier-stack-01",
+      "group": "blurred",
+      "seed": 2026129912,
+      "path": "evaluation/evaluation-012.png",
+      "sha256": "36edf96049ee6adf87ff2ca56f61348cee875f5438790f1c031d36a5d10a8a2c",
+      "width": 1384,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 247,
+              "x2": 366,
+              "y2": 269
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 387,
+              "x2": 684,
+              "y2": 409
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 527,
+              "x2": 452,
+              "y2": 554
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 666,
+              "x2": 600,
+              "y2": 696
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-013",
+      "split": "evaluation",
+      "family": "dossier-stack-01",
+      "group": "low_resolution",
+      "seed": 2026129913,
+      "path": "evaluation/evaluation-013.png",
+      "sha256": "083181c28f658546e019f95f81c38bbb3282acaf4fbb5a95a9d3c17f83c63602",
+      "width": 622,
+      "height": 468,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 75,
+              "y1": 111,
+              "x2": 165,
+              "y2": 122
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 75,
+              "y1": 174,
+              "x2": 308,
+              "y2": 185
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 75,
+              "y1": 237,
+              "x2": 204,
+              "y2": 250
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 75,
+              "y1": 299,
+              "x2": 270,
+              "y2": 314
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-014",
+      "split": "evaluation",
+      "family": "dossier-stack-01",
+      "group": "low_contrast",
+      "seed": 2026129914,
+      "path": "evaluation/evaluation-014.png",
+      "sha256": "e599eb142a83d1c2c4a6d5e30695321d311279101580452e073854ca509fa749",
+      "width": 1384,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 247,
+              "x2": 366,
+              "y2": 269
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 387,
+              "x2": 684,
+              "y2": 409
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 527,
+              "x2": 452,
+              "y2": 554
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 666,
+              "x2": 600,
+              "y2": 696
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-015",
+      "split": "evaluation",
+      "family": "dossier-stack-01",
+      "group": "jpeg",
+      "seed": 2026129915,
+      "path": "evaluation/evaluation-015.jpg",
+      "sha256": "7ba4efd9273610dbedfb0c39c82d4899877f79de535b217eaf5937d948e21ecc",
+      "width": 1384,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 247,
+              "x2": 366,
+              "y2": 269
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 387,
+              "x2": 684,
+              "y2": 409
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 527,
+              "x2": 452,
+              "y2": 554
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 666,
+              "x2": 600,
+              "y2": 696
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-016",
+      "split": "evaluation",
+      "family": "dossier-stack-01",
+      "group": "multiline",
+      "seed": 2026129916,
+      "path": "evaluation/evaluation-016.png",
+      "sha256": "86285a4f5f944a46684b6c3662c6e3f849eb03d4fcf4834ea57b13ebd31ea90c",
+      "width": 1384,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 247,
+              "x2": 366,
+              "y2": 269
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 387,
+              "x2": 480,
+              "y2": 409
+            },
+            {
+              "x1": 168,
+              "y1": 429,
+              "x2": 364,
+              "y2": 451
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 527,
+              "x2": 452,
+              "y2": 554
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 666,
+              "x2": 390,
+              "y2": 689
+            },
+            {
+              "x1": 168,
+              "y1": 708,
+              "x2": 378,
+              "y2": 738
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-017",
+      "split": "evaluation",
+      "family": "dossier-stack-01",
+      "group": "negative",
+      "seed": 2026129917,
+      "path": "evaluation/evaluation-017.png",
+      "sha256": "3d58fd5ea9aea90107ac858f1014cbec8ede274599b644b0241ab0a69ff4ecd6",
+      "width": 1384,
+      "height": 1040,
+      "expected": []
+    },
+    {
+      "id": "evaluation-018",
+      "split": "evaluation",
+      "family": "dossier-stack-02",
+      "group": "normal",
+      "seed": 2026129918,
+      "path": "evaluation/evaluation-018.png",
+      "sha256": "a1095e5e3423d7391d74009cbb2248ba79f07d7144b10c50fe2fc45fc8d14a11",
+      "width": 1408,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 246,
+              "x2": 396,
+              "y2": 270
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 386,
+              "x2": 716,
+              "y2": 410
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 526,
+              "x2": 484,
+              "y2": 555
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 665,
+              "x2": 642,
+              "y2": 698
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-019",
+      "split": "evaluation",
+      "family": "dossier-stack-02",
+      "group": "rotated",
+      "seed": 2026129919,
+      "path": "evaluation/evaluation-019.png",
+      "sha256": "754d8804b7c5aadfcbb3fe51b9165d63a00ef6c00e99d3c700db5b064f42625f",
+      "width": 1040,
+      "height": 1408,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 770,
+              "y1": 198,
+              "x2": 794,
+              "y2": 396
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 630,
+              "y1": 198,
+              "x2": 654,
+              "y2": 716
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 485,
+              "y1": 198,
+              "x2": 514,
+              "y2": 484
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 342,
+              "y1": 198,
+              "x2": 375,
+              "y2": 642
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-020",
+      "split": "evaluation",
+      "family": "dossier-stack-02",
+      "group": "skewed",
+      "seed": 2026129920,
+      "path": "evaluation/evaluation-020.png",
+      "sha256": "604619ba547e4e48604c155d04e5993803c0ae1ae99e1ea501b6ba5ccd63f7c7",
+      "width": 1408,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 180,
+              "y1": 268,
+              "x2": 380,
+              "y2": 306
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 189,
+              "y1": 385,
+              "x2": 709,
+              "y2": 446
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 199,
+              "y1": 541,
+              "x2": 487,
+              "y2": 591
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 209,
+              "y1": 668,
+              "x2": 655,
+              "y2": 733
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-021",
+      "split": "evaluation",
+      "family": "dossier-stack-02",
+      "group": "blurred",
+      "seed": 2026129921,
+      "path": "evaluation/evaluation-021.png",
+      "sha256": "9bc8fa4cecc9f01823395d8213db3c2496e95df0d5926ff3ecc57aeb00393a45",
+      "width": 1408,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 246,
+              "x2": 396,
+              "y2": 270
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 386,
+              "x2": 716,
+              "y2": 410
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 526,
+              "x2": 484,
+              "y2": 555
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 665,
+              "x2": 642,
+              "y2": 698
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-022",
+      "split": "evaluation",
+      "family": "dossier-stack-02",
+      "group": "low_resolution",
+      "seed": 2026129922,
+      "path": "evaluation/evaluation-022.png",
+      "sha256": "36b898d4313e97886f858909ce530cfe8a67f30ff802eced82ae565b67f43d40",
+      "width": 633,
+      "height": 468,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 89,
+              "y1": 110,
+              "x2": 179,
+              "y2": 122
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 89,
+              "y1": 173,
+              "x2": 323,
+              "y2": 185
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 89,
+              "y1": 236,
+              "x2": 218,
+              "y2": 250
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 89,
+              "y1": 299,
+              "x2": 289,
+              "y2": 315
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-023",
+      "split": "evaluation",
+      "family": "dossier-stack-02",
+      "group": "low_contrast",
+      "seed": 2026129923,
+      "path": "evaluation/evaluation-023.png",
+      "sha256": "798d90497605eba252a240623aa65d4c9784895472091269e049de4cc3f51c2c",
+      "width": 1408,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 246,
+              "x2": 396,
+              "y2": 270
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 386,
+              "x2": 716,
+              "y2": 410
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 526,
+              "x2": 484,
+              "y2": 555
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 665,
+              "x2": 642,
+              "y2": 698
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-024",
+      "split": "evaluation",
+      "family": "dossier-stack-02",
+      "group": "jpeg",
+      "seed": 2026129924,
+      "path": "evaluation/evaluation-024.jpg",
+      "sha256": "50c1c17532a494f453baaf166696341ea7e59a9e878ca83fd1b9d9e9326fc633",
+      "width": 1408,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 246,
+              "x2": 396,
+              "y2": 270
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 386,
+              "x2": 716,
+              "y2": 410
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 526,
+              "x2": 484,
+              "y2": 555
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 665,
+              "x2": 642,
+              "y2": 698
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-025",
+      "split": "evaluation",
+      "family": "dossier-stack-02",
+      "group": "multiline",
+      "seed": 2026129925,
+      "path": "evaluation/evaluation-025.png",
+      "sha256": "d7d9347609b1ac1a447e60951462c91705c932f7568b3bdbb29e797245469f97",
+      "width": 1408,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 246,
+              "x2": 396,
+              "y2": 270
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 386,
+              "x2": 512,
+              "y2": 410
+            },
+            {
+              "x1": 198,
+              "y1": 428,
+              "x2": 394,
+              "y2": 452
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 526,
+              "x2": 484,
+              "y2": 555
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 665,
+              "x2": 423,
+              "y2": 690
+            },
+            {
+              "x1": 198,
+              "y1": 707,
+              "x2": 417,
+              "y2": 740
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-026",
+      "split": "evaluation",
+      "family": "dossier-stack-02",
+      "group": "negative",
+      "seed": 2026129926,
+      "path": "evaluation/evaluation-026.png",
+      "sha256": "afb63e14524dfab072b9b672f1db990094c3f4e3f5f3478b447661e736f49635",
+      "width": 1408,
+      "height": 1040,
+      "expected": []
+    },
+    {
+      "id": "evaluation-027",
+      "split": "evaluation",
+      "family": "dossier-stack-03",
+      "group": "normal",
+      "seed": 2026129927,
+      "path": "evaluation/evaluation-027.png",
+      "sha256": "6fdbe36abcba1749458d923574ee9750aeff203d3e6459b019e38f561c133235",
+      "width": 1432,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 247,
+              "x2": 362,
+              "y2": 271
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 387,
+              "x2": 702,
+              "y2": 411
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 527,
+              "x2": 456,
+              "y2": 556
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 666,
+              "x2": 617,
+              "y2": 699
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-028",
+      "split": "evaluation",
+      "family": "dossier-stack-03",
+      "group": "rotated",
+      "seed": 2026129928,
+      "path": "evaluation/evaluation-028.png",
+      "sha256": "829b8936eee9788132b9d6ed80b0bd1cb26791f226143f0ac0153f1339705044",
+      "width": 1040,
+      "height": 1432,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 247,
+              "y1": 1070,
+              "x2": 271,
+              "y2": 1279
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 387,
+              "y1": 730,
+              "x2": 411,
+              "y2": 1279
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 527,
+              "y1": 976,
+              "x2": 556,
+              "y2": 1279
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 666,
+              "y1": 815,
+              "x2": 699,
+              "y2": 1279
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-029",
+      "split": "evaluation",
+      "family": "dossier-stack-03",
+      "group": "skewed",
+      "seed": 2026129929,
+      "path": "evaluation/evaluation-029.png",
+      "sha256": "ee8a61672550f32e6d83cc2b58d24dcfc2357810777953ac3f55dcd777b2e9ba",
+      "width": 1432,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 162,
+              "y1": 227,
+              "x2": 372,
+              "y2": 259
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 157,
+              "y1": 367,
+              "x2": 707,
+              "y2": 411
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 152,
+              "y1": 507,
+              "x2": 456,
+              "y2": 547
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 147,
+              "y1": 646,
+              "x2": 612,
+              "y2": 696
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-030",
+      "split": "evaluation",
+      "family": "dossier-stack-03",
+      "group": "blurred",
+      "seed": 2026129930,
+      "path": "evaluation/evaluation-030.png",
+      "sha256": "9841056af85cde2f89f69045b8ca50677105a8d9351c48a6963575d29d5b1984",
+      "width": 1432,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 247,
+              "x2": 362,
+              "y2": 271
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 387,
+              "x2": 702,
+              "y2": 411
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 527,
+              "x2": 456,
+              "y2": 556
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 666,
+              "x2": 617,
+              "y2": 699
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-031",
+      "split": "evaluation",
+      "family": "dossier-stack-03",
+      "group": "low_resolution",
+      "seed": 2026129931,
+      "path": "evaluation/evaluation-031.png",
+      "sha256": "179c0843aa5eb12a4cd67b5a0bc5f63685aaa2522db0f4ea483124a2777c93cc",
+      "width": 644,
+      "height": 468,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 68,
+              "y1": 111,
+              "x2": 163,
+              "y2": 122
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 68,
+              "y1": 174,
+              "x2": 316,
+              "y2": 185
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 68,
+              "y1": 237,
+              "x2": 206,
+              "y2": 251
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 68,
+              "y1": 299,
+              "x2": 278,
+              "y2": 315
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-032",
+      "split": "evaluation",
+      "family": "dossier-stack-03",
+      "group": "low_contrast",
+      "seed": 2026129932,
+      "path": "evaluation/evaluation-032.png",
+      "sha256": "9681f16254d06b958e7d10d12bfe508d7267eed7945166494310c9038101cf0a",
+      "width": 1432,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 247,
+              "x2": 362,
+              "y2": 271
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 387,
+              "x2": 702,
+              "y2": 411
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 527,
+              "x2": 456,
+              "y2": 556
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 666,
+              "x2": 617,
+              "y2": 699
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-033",
+      "split": "evaluation",
+      "family": "dossier-stack-03",
+      "group": "jpeg",
+      "seed": 2026129933,
+      "path": "evaluation/evaluation-033.jpg",
+      "sha256": "6a26ec3bbc7a98ca51c0267b8768c2170b54434cc16899fcb0a45d7bc2a7cb9d",
+      "width": 1432,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 247,
+              "x2": 362,
+              "y2": 271
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 387,
+              "x2": 702,
+              "y2": 411
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 527,
+              "x2": 456,
+              "y2": 556
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 666,
+              "x2": 617,
+              "y2": 699
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-034",
+      "split": "evaluation",
+      "family": "dossier-stack-03",
+      "group": "multiline",
+      "seed": 2026129934,
+      "path": "evaluation/evaluation-034.png",
+      "sha256": "b7c41a7970af74a4791240b8cd8029de559cc2cbcd12b0760e29269bbef53a06",
+      "width": 1432,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 247,
+              "x2": 362,
+              "y2": 271
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 387,
+              "x2": 485,
+              "y2": 411
+            },
+            {
+              "x1": 153,
+              "y1": 429,
+              "x2": 361,
+              "y2": 453
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 527,
+              "x2": 456,
+              "y2": 556
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 153,
+              "y1": 666,
+              "x2": 390,
+              "y2": 691
+            },
+            {
+              "x1": 153,
+              "y1": 708,
+              "x2": 380,
+              "y2": 741
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-035",
+      "split": "evaluation",
+      "family": "dossier-stack-03",
+      "group": "negative",
+      "seed": 2026129935,
+      "path": "evaluation/evaluation-035.png",
+      "sha256": "54a20f4e911481ef41edf12d71c85846853656770a4243bc5a4a8294232f1b48",
+      "width": 1432,
+      "height": 1040,
+      "expected": []
+    },
+    {
+      "id": "evaluation-036",
+      "split": "evaluation",
+      "family": "dossier-stack-04",
+      "group": "normal",
+      "seed": 2026129936,
+      "path": "evaluation/evaluation-036.png",
+      "sha256": "b4b5d8d9e38f0efba4a0a3a464dd85a837d11468b47e6b01ae89c27f8118cab2",
+      "width": 1456,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 247,
+              "x2": 392,
+              "y2": 272
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 387,
+              "x2": 733,
+              "y2": 412
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 527,
+              "x2": 486,
+              "y2": 558
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 666,
+              "x2": 655,
+              "y2": 700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-037",
+      "split": "evaluation",
+      "family": "dossier-stack-04",
+      "group": "rotated",
+      "seed": 2026129937,
+      "path": "evaluation/evaluation-037.png",
+      "sha256": "69f8a70b52e47a29100d346880aab200f5a35e8a705b6209ab8c89d0d35f4448",
+      "width": 1456,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 1064,
+              "y1": 768,
+              "x2": 1273,
+              "y2": 793
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 723,
+              "y1": 628,
+              "x2": 1273,
+              "y2": 653
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 970,
+              "y1": 482,
+              "x2": 1273,
+              "y2": 513
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 801,
+              "y1": 340,
+              "x2": 1273,
+              "y2": 374
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-038",
+      "split": "evaluation",
+      "family": "dossier-stack-04",
+      "group": "skewed",
+      "seed": 2026129938,
+      "path": "evaluation/evaluation-038.png",
+      "sha256": "8d5f4627ba1d3d0714509b9b569975ad2f38e5c2f473cda3d9a85e9ff49f880a",
+      "width": 1456,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 169,
+              "y1": 264,
+              "x2": 380,
+              "y2": 301
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 176,
+              "y1": 386,
+              "x2": 728,
+              "y2": 441
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 184,
+              "y1": 539,
+              "x2": 489,
+              "y2": 587
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 191,
+              "y1": 669,
+              "x2": 665,
+              "y2": 729
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-039",
+      "split": "evaluation",
+      "family": "dossier-stack-04",
+      "group": "blurred",
+      "seed": 2026129939,
+      "path": "evaluation/evaluation-039.png",
+      "sha256": "dedbaef9df804c9de134e028e714e419dbdf47ef9a2b4e3111bf7f6560cecf7e",
+      "width": 1456,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 247,
+              "x2": 392,
+              "y2": 272
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 387,
+              "x2": 733,
+              "y2": 412
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 527,
+              "x2": 486,
+              "y2": 558
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 666,
+              "x2": 655,
+              "y2": 700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-040",
+      "split": "evaluation",
+      "family": "dossier-stack-04",
+      "group": "low_resolution",
+      "seed": 2026129940,
+      "path": "evaluation/evaluation-040.png",
+      "sha256": "f46b687d30fb9dea65dd58e2336228ceb71a5e126ada3c339452d8700cffbdf6",
+      "width": 655,
+      "height": 468,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 82,
+              "y1": 111,
+              "x2": 177,
+              "y2": 123
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 82,
+              "y1": 174,
+              "x2": 330,
+              "y2": 186
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 82,
+              "y1": 237,
+              "x2": 219,
+              "y2": 252
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 82,
+              "y1": 299,
+              "x2": 295,
+              "y2": 315
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-041",
+      "split": "evaluation",
+      "family": "dossier-stack-04",
+      "group": "low_contrast",
+      "seed": 2026129941,
+      "path": "evaluation/evaluation-041.png",
+      "sha256": "c36bd090b6c6a46a527948e1c3fabbf7fdb763fce43442a9f07ae1a8520e796e",
+      "width": 1456,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 247,
+              "x2": 392,
+              "y2": 272
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 387,
+              "x2": 733,
+              "y2": 412
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 527,
+              "x2": 486,
+              "y2": 558
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 666,
+              "x2": 655,
+              "y2": 700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-042",
+      "split": "evaluation",
+      "family": "dossier-stack-04",
+      "group": "jpeg",
+      "seed": 2026129942,
+      "path": "evaluation/evaluation-042.jpg",
+      "sha256": "7d906b5d63051428fc4caeba2430dfa743ac1980c3308d616871d7b984f6bc7f",
+      "width": 1456,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 247,
+              "x2": 392,
+              "y2": 272
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 387,
+              "x2": 733,
+              "y2": 412
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 527,
+              "x2": 486,
+              "y2": 558
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 666,
+              "x2": 655,
+              "y2": 700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-043",
+      "split": "evaluation",
+      "family": "dossier-stack-04",
+      "group": "multiline",
+      "seed": 2026129943,
+      "path": "evaluation/evaluation-043.png",
+      "sha256": "cafcdeac186e94c40165444e6c3d780c3984b5e5c5096994fec51e0f5b074095",
+      "width": 1456,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 247,
+              "x2": 392,
+              "y2": 272
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 387,
+              "x2": 516,
+              "y2": 412
+            },
+            {
+              "x1": 183,
+              "y1": 429,
+              "x2": 391,
+              "y2": 454
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 527,
+              "x2": 486,
+              "y2": 558
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 666,
+              "x2": 422,
+              "y2": 692
+            },
+            {
+              "x1": 183,
+              "y1": 708,
+              "x2": 416,
+              "y2": 742
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-044",
+      "split": "evaluation",
+      "family": "dossier-stack-04",
+      "group": "negative",
+      "seed": 2026129944,
+      "path": "evaluation/evaluation-044.png",
+      "sha256": "dcd21dc2262ef76d0be3fb469352f130e556127996213b4928ed521d918dc6d6",
+      "width": 1456,
+      "height": 1040,
+      "expected": []
+    },
+    {
+      "id": "evaluation-045",
+      "split": "evaluation",
+      "family": "dossier-stack-05",
+      "group": "normal",
+      "seed": 2026129945,
+      "path": "evaluation/evaluation-045.png",
+      "sha256": "bd5db9f22404641808846ed42e775979f01991fbab5498efd89e74cd799ecdef",
+      "width": 1480,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 246,
+              "x2": 400,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 386,
+              "x2": 705,
+              "y2": 408
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 526,
+              "x2": 484,
+              "y2": 553
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 665,
+              "x2": 628,
+              "y2": 695
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-046",
+      "split": "evaluation",
+      "family": "dossier-stack-05",
+      "group": "rotated",
+      "seed": 2026129946,
+      "path": "evaluation/evaluation-046.png",
+      "sha256": "4befd0e7ce64fcb20d75f9172fc9aa1baca783b8e71dde2de170df4a320d1c28",
+      "width": 1040,
+      "height": 1480,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 772,
+              "y1": 213,
+              "x2": 794,
+              "y2": 400
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 632,
+              "y1": 213,
+              "x2": 654,
+              "y2": 705
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 487,
+              "y1": 213,
+              "x2": 514,
+              "y2": 484
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 345,
+              "y1": 213,
+              "x2": 375,
+              "y2": 628
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-047",
+      "split": "evaluation",
+      "family": "dossier-stack-05",
+      "group": "skewed",
+      "seed": 2026129947,
+      "path": "evaluation/evaluation-047.png",
+      "sha256": "47fcf6e1ff9c20f743dd4f21160f9cfae3f6a7bc7a223ddce43d48b0a0158452",
+      "width": 1480,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 231,
+              "y1": 209,
+              "x2": 420,
+              "y2": 245
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 222,
+              "y1": 349,
+              "x2": 715,
+              "y2": 406
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 211,
+              "y1": 489,
+              "x2": 485,
+              "y2": 536
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 202,
+              "y1": 627,
+              "x2": 619,
+              "y2": 687
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-048",
+      "split": "evaluation",
+      "family": "dossier-stack-05",
+      "group": "blurred",
+      "seed": 2026129948,
+      "path": "evaluation/evaluation-048.png",
+      "sha256": "825a7273f11d7c51dbbc11809dd52aa5537c5ff2308a3f8098843f3e8d646fdc",
+      "width": 1480,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 246,
+              "x2": 400,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 386,
+              "x2": 705,
+              "y2": 408
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 526,
+              "x2": 484,
+              "y2": 553
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 665,
+              "x2": 628,
+              "y2": 695
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-049",
+      "split": "evaluation",
+      "family": "dossier-stack-05",
+      "group": "low_resolution",
+      "seed": 2026129949,
+      "path": "evaluation/evaluation-049.png",
+      "sha256": "9b966b5bf124fc27c972f655b9a4c647d445e0c04f09d6c4cdaefe3bd52704f0",
+      "width": 666,
+      "height": 468,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 95,
+              "y1": 110,
+              "x2": 180,
+              "y2": 121
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 95,
+              "y1": 173,
+              "x2": 318,
+              "y2": 184
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 95,
+              "y1": 236,
+              "x2": 218,
+              "y2": 249
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 95,
+              "y1": 299,
+              "x2": 283,
+              "y2": 313
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-050",
+      "split": "evaluation",
+      "family": "dossier-stack-05",
+      "group": "low_contrast",
+      "seed": 2026129950,
+      "path": "evaluation/evaluation-050.png",
+      "sha256": "f35e1da6034655201add750e7f3d6b40b3e44bec3d9b529d3d962b4ae0ff656d",
+      "width": 1480,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 246,
+              "x2": 400,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 386,
+              "x2": 705,
+              "y2": 408
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 526,
+              "x2": 484,
+              "y2": 553
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 665,
+              "x2": 628,
+              "y2": 695
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-051",
+      "split": "evaluation",
+      "family": "dossier-stack-05",
+      "group": "jpeg",
+      "seed": 2026129951,
+      "path": "evaluation/evaluation-051.jpg",
+      "sha256": "51c33637ee21dd5b89fd254763f80409f26b7c241e9e98ce810aeab2003de285",
+      "width": 1480,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 246,
+              "x2": 400,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 386,
+              "x2": 705,
+              "y2": 408
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 526,
+              "x2": 484,
+              "y2": 553
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 665,
+              "x2": 628,
+              "y2": 695
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-052",
+      "split": "evaluation",
+      "family": "dossier-stack-05",
+      "group": "multiline",
+      "seed": 2026129952,
+      "path": "evaluation/evaluation-052.png",
+      "sha256": "baab289ee3b12fe52593d7a332d76e108b9cfe4109b6858e45067c31d09233a5",
+      "width": 1480,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 246,
+              "x2": 400,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 386,
+              "x2": 511,
+              "y2": 408
+            },
+            {
+              "x1": 213,
+              "y1": 428,
+              "x2": 399,
+              "y2": 450
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 526,
+              "x2": 484,
+              "y2": 553
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 665,
+              "x2": 424,
+              "y2": 688
+            },
+            {
+              "x1": 213,
+              "y1": 707,
+              "x2": 417,
+              "y2": 737
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-053",
+      "split": "evaluation",
+      "family": "dossier-stack-05",
+      "group": "negative",
+      "seed": 2026129953,
+      "path": "evaluation/evaluation-053.png",
+      "sha256": "f47a9aa6e562dda52fed4500882954481e82e92379373164a9bed7f2d8c6104e",
+      "width": 1480,
+      "height": 1040,
+      "expected": []
+    },
+    {
+      "id": "evaluation-054",
+      "split": "evaluation",
+      "family": "dossier-stack-06",
+      "group": "normal",
+      "seed": 2026129954,
+      "path": "evaluation/evaluation-054.png",
+      "sha256": "5c1705d237c162837082c90c564ed3292bbb0e2761c904f718014c526a6dbd44",
+      "width": 1504,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 247,
+              "x2": 366,
+              "y2": 269
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 387,
+              "x2": 684,
+              "y2": 409
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 527,
+              "x2": 452,
+              "y2": 554
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 666,
+              "x2": 600,
+              "y2": 696
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-055",
+      "split": "evaluation",
+      "family": "dossier-stack-06",
+      "group": "rotated",
+      "seed": 2026129955,
+      "path": "evaluation/evaluation-055.png",
+      "sha256": "d2ec1e72b4f4e039f6d4b6b3ec5daddd823f5a452152dca3e16e54088d3ccfba",
+      "width": 1040,
+      "height": 1504,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 247,
+              "y1": 1138,
+              "x2": 269,
+              "y2": 1336
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 387,
+              "y1": 820,
+              "x2": 409,
+              "y2": 1336
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 527,
+              "y1": 1052,
+              "x2": 554,
+              "y2": 1336
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 666,
+              "y1": 904,
+              "x2": 696,
+              "y2": 1336
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-056",
+      "split": "evaluation",
+      "family": "dossier-stack-06",
+      "group": "skewed",
+      "seed": 2026129956,
+      "path": "evaluation/evaluation-056.png",
+      "sha256": "182ab56d6ce72c774d3bf3a2ac4c067be4ce70fdd2d9f2dc75e1665a1be0bc69",
+      "width": 1504,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 158,
+              "y1": 260,
+              "x2": 358,
+              "y2": 290
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 163,
+              "y1": 389,
+              "x2": 681,
+              "y2": 430
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 537,
+              "x2": 454,
+              "y2": 575
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 173,
+              "y1": 671,
+              "x2": 607,
+              "y2": 717
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-057",
+      "split": "evaluation",
+      "family": "dossier-stack-06",
+      "group": "blurred",
+      "seed": 2026129957,
+      "path": "evaluation/evaluation-057.png",
+      "sha256": "a130f894feceb021adce9d48e20f78b4a4e4f8be30657fe75339ad25fbdcc8b8",
+      "width": 1504,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 247,
+              "x2": 366,
+              "y2": 269
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 387,
+              "x2": 684,
+              "y2": 409
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 527,
+              "x2": 452,
+              "y2": 554
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 666,
+              "x2": 600,
+              "y2": 696
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-058",
+      "split": "evaluation",
+      "family": "dossier-stack-06",
+      "group": "low_resolution",
+      "seed": 2026129958,
+      "path": "evaluation/evaluation-058.png",
+      "sha256": "73ffee2f0084e7c38e0fd196c9a5ed453494ec2c79251af04d41f0eccd7c1b99",
+      "width": 676,
+      "height": 468,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 75,
+              "y1": 111,
+              "x2": 165,
+              "y2": 122
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 75,
+              "y1": 174,
+              "x2": 308,
+              "y2": 185
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 75,
+              "y1": 237,
+              "x2": 204,
+              "y2": 250
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 75,
+              "y1": 299,
+              "x2": 270,
+              "y2": 314
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-059",
+      "split": "evaluation",
+      "family": "dossier-stack-06",
+      "group": "low_contrast",
+      "seed": 2026129959,
+      "path": "evaluation/evaluation-059.png",
+      "sha256": "c333852d1eea271dc735bcfb641f129c900625fbc54a05bfd2f3766aebb5186b",
+      "width": 1504,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 247,
+              "x2": 366,
+              "y2": 269
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 387,
+              "x2": 684,
+              "y2": 409
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 527,
+              "x2": 452,
+              "y2": 554
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 666,
+              "x2": 600,
+              "y2": 696
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-060",
+      "split": "evaluation",
+      "family": "dossier-stack-06",
+      "group": "jpeg",
+      "seed": 2026129960,
+      "path": "evaluation/evaluation-060.jpg",
+      "sha256": "49692bec9a22a921c902833447fe6a186796ff5ceeb7a20d4950ee74cf606051",
+      "width": 1504,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 247,
+              "x2": 366,
+              "y2": 269
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 387,
+              "x2": 684,
+              "y2": 409
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 527,
+              "x2": 452,
+              "y2": 554
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 666,
+              "x2": 600,
+              "y2": 696
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-061",
+      "split": "evaluation",
+      "family": "dossier-stack-06",
+      "group": "multiline",
+      "seed": 2026129961,
+      "path": "evaluation/evaluation-061.png",
+      "sha256": "1bebd3b3fad826aa4794b926819889ffb56df5f5424bc8171376dffc16659e75",
+      "width": 1504,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 247,
+              "x2": 366,
+              "y2": 269
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 387,
+              "x2": 480,
+              "y2": 409
+            },
+            {
+              "x1": 168,
+              "y1": 429,
+              "x2": 364,
+              "y2": 451
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 527,
+              "x2": 452,
+              "y2": 554
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 168,
+              "y1": 666,
+              "x2": 390,
+              "y2": 689
+            },
+            {
+              "x1": 168,
+              "y1": 708,
+              "x2": 378,
+              "y2": 738
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-062",
+      "split": "evaluation",
+      "family": "dossier-stack-06",
+      "group": "negative",
+      "seed": 2026129962,
+      "path": "evaluation/evaluation-062.png",
+      "sha256": "651bd7f52696238d31d804091ef4778adb801f198a3a4e340f235aec7beadd13",
+      "width": 1504,
+      "height": 1040,
+      "expected": []
+    },
+    {
+      "id": "evaluation-063",
+      "split": "evaluation",
+      "family": "dossier-stack-07",
+      "group": "normal",
+      "seed": 2026129963,
+      "path": "evaluation/evaluation-063.png",
+      "sha256": "32c0389a11149d04d9252454827356f28ee62b5135c500b24418f761c97335bd",
+      "width": 1528,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 246,
+              "x2": 396,
+              "y2": 270
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 386,
+              "x2": 716,
+              "y2": 410
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 526,
+              "x2": 484,
+              "y2": 555
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 665,
+              "x2": 642,
+              "y2": 698
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-064",
+      "split": "evaluation",
+      "family": "dossier-stack-07",
+      "group": "rotated",
+      "seed": 2026129964,
+      "path": "evaluation/evaluation-064.png",
+      "sha256": "2cd56057c8c9d6ef1645ca0220ac8d058a52a5d3af0cbd41cb8610caff902144",
+      "width": 1528,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 1132,
+              "y1": 770,
+              "x2": 1330,
+              "y2": 794
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 812,
+              "y1": 630,
+              "x2": 1330,
+              "y2": 654
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 1044,
+              "y1": 485,
+              "x2": 1330,
+              "y2": 514
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 886,
+              "y1": 342,
+              "x2": 1330,
+              "y2": 375
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-065",
+      "split": "evaluation",
+      "family": "dossier-stack-07",
+      "group": "skewed",
+      "seed": 2026129965,
+      "path": "evaluation/evaluation-065.png",
+      "sha256": "2ee9df44aaf10bb2988f3bef4e7cc3fcf9b9928ac0eb8389cddd410b036ff29d",
+      "width": 1528,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 211,
+              "y1": 216,
+              "x2": 411,
+              "y2": 252
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 204,
+              "y1": 356,
+              "x2": 724,
+              "y2": 408
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 196,
+              "y1": 496,
+              "x2": 485,
+              "y2": 541
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 189,
+              "y1": 635,
+              "x2": 635,
+              "y2": 692
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-066",
+      "split": "evaluation",
+      "family": "dossier-stack-07",
+      "group": "blurred",
+      "seed": 2026129966,
+      "path": "evaluation/evaluation-066.png",
+      "sha256": "991d69705bb269dee8f665ac798084e4e59401614e5f4162defa107187235fa9",
+      "width": 1528,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 246,
+              "x2": 396,
+              "y2": 270
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 386,
+              "x2": 716,
+              "y2": 410
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 526,
+              "x2": 484,
+              "y2": 555
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 665,
+              "x2": 642,
+              "y2": 698
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-067",
+      "split": "evaluation",
+      "family": "dossier-stack-07",
+      "group": "low_resolution",
+      "seed": 2026129967,
+      "path": "evaluation/evaluation-067.png",
+      "sha256": "cb45f01705e4177b1e588531bf245d2dcbc3c782b1b4faa110463632f48fe026",
+      "width": 687,
+      "height": 468,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 89,
+              "y1": 110,
+              "x2": 179,
+              "y2": 122
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 89,
+              "y1": 173,
+              "x2": 323,
+              "y2": 185
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 89,
+              "y1": 236,
+              "x2": 218,
+              "y2": 250
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 89,
+              "y1": 299,
+              "x2": 289,
+              "y2": 315
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-068",
+      "split": "evaluation",
+      "family": "dossier-stack-07",
+      "group": "low_contrast",
+      "seed": 2026129968,
+      "path": "evaluation/evaluation-068.png",
+      "sha256": "6935e686bd2cb0a59f3e6dbe57f1d62c13d9eaff1fc3985ee7bb1be930444550",
+      "width": 1528,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 246,
+              "x2": 396,
+              "y2": 270
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 386,
+              "x2": 716,
+              "y2": 410
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 526,
+              "x2": 484,
+              "y2": 555
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 665,
+              "x2": 642,
+              "y2": 698
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-069",
+      "split": "evaluation",
+      "family": "dossier-stack-07",
+      "group": "jpeg",
+      "seed": 2026129969,
+      "path": "evaluation/evaluation-069.jpg",
+      "sha256": "213216c5f369e15eb7dfd6970a7ceec1e41c47a3f739e5b81ee15419972cef16",
+      "width": 1528,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 246,
+              "x2": 396,
+              "y2": 270
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 386,
+              "x2": 716,
+              "y2": 410
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 526,
+              "x2": 484,
+              "y2": 555
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 665,
+              "x2": 642,
+              "y2": 698
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-070",
+      "split": "evaluation",
+      "family": "dossier-stack-07",
+      "group": "multiline",
+      "seed": 2026129970,
+      "path": "evaluation/evaluation-070.png",
+      "sha256": "286acb4131f5eb25224da3da4230a830fdb1ac81e3731fa5e960aa3de1783542",
+      "width": 1528,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 246,
+              "x2": 396,
+              "y2": 270
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 386,
+              "x2": 512,
+              "y2": 410
+            },
+            {
+              "x1": 198,
+              "y1": 428,
+              "x2": 394,
+              "y2": 452
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 526,
+              "x2": 484,
+              "y2": 555
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 198,
+              "y1": 665,
+              "x2": 423,
+              "y2": 690
+            },
+            {
+              "x1": 198,
+              "y1": 707,
+              "x2": 417,
+              "y2": 740
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-071",
+      "split": "evaluation",
+      "family": "dossier-stack-07",
+      "group": "negative",
+      "seed": 2026129971,
+      "path": "evaluation/evaluation-071.png",
+      "sha256": "7c0a68ea0ea4b7023fbabce9b732f5faa52170079cac364a382263bba6e00291",
+      "width": 1528,
+      "height": 1040,
+      "expected": []
+    },
+    {
+      "id": "evaluation-072",
+      "split": "evaluation",
+      "family": "dossier-stack-08",
+      "group": "normal",
+      "seed": 2026129972,
+      "path": "evaluation/evaluation-072.png",
+      "sha256": "cb1058df76a1d8acb6baf0d2e5d6f4b8c3f786e41d58cc02d7c3b61b1c777494",
+      "width": 1552,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 247,
+              "x2": 437,
+              "y2": 271
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 387,
+              "x2": 777,
+              "y2": 411
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 527,
+              "x2": 531,
+              "y2": 556
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 666,
+              "x2": 692,
+              "y2": 699
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-073",
+      "split": "evaluation",
+      "family": "dossier-stack-08",
+      "group": "rotated",
+      "seed": 2026129973,
+      "path": "evaluation/evaluation-073.png",
+      "sha256": "a72076aa31410ca093c05fd7ec69c367755b773638711e72ffeda1afb47f7543",
+      "width": 1040,
+      "height": 1552,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 769,
+              "y1": 228,
+              "x2": 793,
+              "y2": 437
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 629,
+              "y1": 228,
+              "x2": 653,
+              "y2": 777
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 484,
+              "y1": 228,
+              "x2": 513,
+              "y2": 531
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 341,
+              "y1": 228,
+              "x2": 374,
+              "y2": 692
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-074",
+      "split": "evaluation",
+      "family": "dossier-stack-08",
+      "group": "skewed",
+      "seed": 2026129974,
+      "path": "evaluation/evaluation-074.png",
+      "sha256": "dd056713093fa5bbd392ffbbae73109917b30dbce10db8f67ab6bc8c0944e87b",
+      "width": 1552,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 210,
+              "y1": 271,
+              "x2": 421,
+              "y2": 310
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 220,
+              "y1": 387,
+              "x2": 770,
+              "y2": 450
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 229,
+              "y1": 544,
+              "x2": 535,
+              "y2": 595
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 239,
+              "y1": 671,
+              "x2": 705,
+              "y2": 737
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-075",
+      "split": "evaluation",
+      "family": "dossier-stack-08",
+      "group": "blurred",
+      "seed": 2026129975,
+      "path": "evaluation/evaluation-075.png",
+      "sha256": "2104b31a4115dc4d00e96c68360a19dfd35e77b87ce89c61f01b0fdf2d54ddae",
+      "width": 1552,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 247,
+              "x2": 437,
+              "y2": 271
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 387,
+              "x2": 777,
+              "y2": 411
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 527,
+              "x2": 531,
+              "y2": 556
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 666,
+              "x2": 692,
+              "y2": 699
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-076",
+      "split": "evaluation",
+      "family": "dossier-stack-08",
+      "group": "low_resolution",
+      "seed": 2026129976,
+      "path": "evaluation/evaluation-076.png",
+      "sha256": "758c17d0cd3e166c703cdd8a4b3b2e90882f905e2527e76e6a325a9699a93f5b",
+      "width": 698,
+      "height": 468,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 102,
+              "y1": 111,
+              "x2": 197,
+              "y2": 122
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 102,
+              "y1": 174,
+              "x2": 350,
+              "y2": 185
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 102,
+              "y1": 237,
+              "x2": 239,
+              "y2": 251
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 102,
+              "y1": 299,
+              "x2": 312,
+              "y2": 315
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-077",
+      "split": "evaluation",
+      "family": "dossier-stack-08",
+      "group": "low_contrast",
+      "seed": 2026129977,
+      "path": "evaluation/evaluation-077.png",
+      "sha256": "3eaa6fd87362bb395e73ddfc20c748236d6dac10c960f56d4da91d53382f8b65",
+      "width": 1552,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 247,
+              "x2": 437,
+              "y2": 271
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 387,
+              "x2": 777,
+              "y2": 411
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 527,
+              "x2": 531,
+              "y2": 556
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 666,
+              "x2": 692,
+              "y2": 699
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-078",
+      "split": "evaluation",
+      "family": "dossier-stack-08",
+      "group": "jpeg",
+      "seed": 2026129978,
+      "path": "evaluation/evaluation-078.jpg",
+      "sha256": "eb2b8692c711048251236caf6b559b32c0d5c823eec38c3ad3fac7273a32df95",
+      "width": 1552,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 247,
+              "x2": 437,
+              "y2": 271
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 387,
+              "x2": 777,
+              "y2": 411
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 527,
+              "x2": 531,
+              "y2": 556
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 666,
+              "x2": 692,
+              "y2": 699
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-079",
+      "split": "evaluation",
+      "family": "dossier-stack-08",
+      "group": "multiline",
+      "seed": 2026129979,
+      "path": "evaluation/evaluation-079.png",
+      "sha256": "8a073902a93baa3ff797c25754d1e2006f64f49ef4a4ec7ae909187ca9af1aa8",
+      "width": 1552,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 247,
+              "x2": 437,
+              "y2": 271
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 387,
+              "x2": 560,
+              "y2": 411
+            },
+            {
+              "x1": 228,
+              "y1": 429,
+              "x2": 436,
+              "y2": 453
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 527,
+              "x2": 531,
+              "y2": 556
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 228,
+              "y1": 666,
+              "x2": 465,
+              "y2": 691
+            },
+            {
+              "x1": 228,
+              "y1": 708,
+              "x2": 455,
+              "y2": 741
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-080",
+      "split": "evaluation",
+      "family": "dossier-stack-08",
+      "group": "negative",
+      "seed": 2026129980,
+      "path": "evaluation/evaluation-080.png",
+      "sha256": "462301b0bb916d2697e32a0809c9c44a9040b6ae0616676545c5ba7fc693f863",
+      "width": 1552,
+      "height": 1040,
+      "expected": []
+    },
+    {
+      "id": "evaluation-081",
+      "split": "evaluation",
+      "family": "dossier-stack-09",
+      "group": "normal",
+      "seed": 2026129981,
+      "path": "evaluation/evaluation-081.png",
+      "sha256": "191372390dbd88525b5a31b7461ca5b4a2d31117fe4a6a80577e8ac0738f6c3c",
+      "width": 1576,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 247,
+              "x2": 392,
+              "y2": 272
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 387,
+              "x2": 733,
+              "y2": 412
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 527,
+              "x2": 486,
+              "y2": 558
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 666,
+              "x2": 655,
+              "y2": 700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-082",
+      "split": "evaluation",
+      "family": "dossier-stack-09",
+      "group": "rotated",
+      "seed": 2026129982,
+      "path": "evaluation/evaluation-082.png",
+      "sha256": "5fbc3b581dfea4be794f0cc031c56b695f14da610082ed6cd15367d121e1a112",
+      "width": 1040,
+      "height": 1576,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 247,
+              "y1": 1184,
+              "x2": 272,
+              "y2": 1393
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 387,
+              "y1": 843,
+              "x2": 412,
+              "y2": 1393
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 527,
+              "y1": 1090,
+              "x2": 558,
+              "y2": 1393
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 666,
+              "y1": 921,
+              "x2": 700,
+              "y2": 1393
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-083",
+      "split": "evaluation",
+      "family": "dossier-stack-09",
+      "group": "skewed",
+      "seed": 2026129983,
+      "path": "evaluation/evaluation-083.png",
+      "sha256": "b949d1e77a18c2d9bf44d426ee90674ae0a9a512ec4fe788a769c23e0c0a180c",
+      "width": 1576,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 192,
+              "y1": 226,
+              "x2": 402,
+              "y2": 259
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 187,
+              "y1": 365,
+              "x2": 738,
+              "y2": 411
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 182,
+              "y1": 505,
+              "x2": 486,
+              "y2": 548
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 177,
+              "y1": 644,
+              "x2": 650,
+              "y2": 696
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-084",
+      "split": "evaluation",
+      "family": "dossier-stack-09",
+      "group": "blurred",
+      "seed": 2026129984,
+      "path": "evaluation/evaluation-084.png",
+      "sha256": "df75199cd9c165c937b78dc043d467118894d5799fe9b072d90d6d922b71807d",
+      "width": 1576,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 247,
+              "x2": 392,
+              "y2": 272
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 387,
+              "x2": 733,
+              "y2": 412
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 527,
+              "x2": 486,
+              "y2": 558
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 666,
+              "x2": 655,
+              "y2": 700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-085",
+      "split": "evaluation",
+      "family": "dossier-stack-09",
+      "group": "low_resolution",
+      "seed": 2026129985,
+      "path": "evaluation/evaluation-085.png",
+      "sha256": "df3f18af2a23e0415730ac6e5ae477ae1bd093e8ad68eabe36f0fbf4e53999de",
+      "width": 709,
+      "height": 468,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 82,
+              "y1": 111,
+              "x2": 177,
+              "y2": 123
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 82,
+              "y1": 174,
+              "x2": 330,
+              "y2": 186
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 82,
+              "y1": 237,
+              "x2": 219,
+              "y2": 252
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 82,
+              "y1": 299,
+              "x2": 295,
+              "y2": 315
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-086",
+      "split": "evaluation",
+      "family": "dossier-stack-09",
+      "group": "low_contrast",
+      "seed": 2026129986,
+      "path": "evaluation/evaluation-086.png",
+      "sha256": "7c883a2a02e5f6602b7412adbaf3acd613fcd4f7d59df929e88e1edc96ba5982",
+      "width": 1576,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 247,
+              "x2": 392,
+              "y2": 272
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 387,
+              "x2": 733,
+              "y2": 412
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 527,
+              "x2": 486,
+              "y2": 558
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 666,
+              "x2": 655,
+              "y2": 700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-087",
+      "split": "evaluation",
+      "family": "dossier-stack-09",
+      "group": "jpeg",
+      "seed": 2026129987,
+      "path": "evaluation/evaluation-087.jpg",
+      "sha256": "8e79dad06ccdf2cc5018a2a20719483e83d2f042ad116cb9240070b4cbfc36b8",
+      "width": 1576,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 247,
+              "x2": 392,
+              "y2": 272
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 387,
+              "x2": 733,
+              "y2": 412
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 527,
+              "x2": 486,
+              "y2": 558
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 666,
+              "x2": 655,
+              "y2": 700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-088",
+      "split": "evaluation",
+      "family": "dossier-stack-09",
+      "group": "multiline",
+      "seed": 2026129988,
+      "path": "evaluation/evaluation-088.png",
+      "sha256": "e72810a5b9183245106d0ec9b1d7b49482398e76a9c00023d9abd7745ba7078f",
+      "width": 1576,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 247,
+              "x2": 392,
+              "y2": 272
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 387,
+              "x2": 516,
+              "y2": 412
+            },
+            {
+              "x1": 183,
+              "y1": 429,
+              "x2": 391,
+              "y2": 454
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 527,
+              "x2": 486,
+              "y2": 558
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 183,
+              "y1": 666,
+              "x2": 422,
+              "y2": 692
+            },
+            {
+              "x1": 183,
+              "y1": 708,
+              "x2": 416,
+              "y2": 742
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-089",
+      "split": "evaluation",
+      "family": "dossier-stack-09",
+      "group": "negative",
+      "seed": 2026129989,
+      "path": "evaluation/evaluation-089.png",
+      "sha256": "74d61a7f82ba02ffd6f7d540b9341f864dc6775fbedefc441a59fd933e814dad",
+      "width": 1576,
+      "height": 1040,
+      "expected": []
+    },
+    {
+      "id": "evaluation-090",
+      "split": "evaluation",
+      "family": "dossier-stack-10",
+      "group": "normal",
+      "seed": 2026129990,
+      "path": "evaluation/evaluation-090.png",
+      "sha256": "4bc5a5c712f9bae2850e31bfc2a120afaf3d0c1b800179319cfe5815d53100fc",
+      "width": 1600,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 246,
+              "x2": 400,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 386,
+              "x2": 705,
+              "y2": 408
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 526,
+              "x2": 484,
+              "y2": 553
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 665,
+              "x2": 628,
+              "y2": 695
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-091",
+      "split": "evaluation",
+      "family": "dossier-stack-10",
+      "group": "rotated",
+      "seed": 2026129991,
+      "path": "evaluation/evaluation-091.png",
+      "sha256": "2065ef6d876341e6b23fe4f3202b440406ddcb6f854a5f55893851e5376a7138",
+      "width": 1600,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 1200,
+              "y1": 772,
+              "x2": 1387,
+              "y2": 794
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 895,
+              "y1": 632,
+              "x2": 1387,
+              "y2": 654
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 1116,
+              "y1": 487,
+              "x2": 1387,
+              "y2": 514
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 972,
+              "y1": 345,
+              "x2": 1387,
+              "y2": 375
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-092",
+      "split": "evaluation",
+      "family": "dossier-stack-10",
+      "group": "skewed",
+      "seed": 2026129992,
+      "path": "evaluation/evaluation-092.png",
+      "sha256": "ab4b1d005167692b7d2d8e758f715b93fb26b7a28919ae375031efecd0821678",
+      "width": 1600,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 199,
+              "y1": 267,
+              "x2": 388,
+              "y2": 300
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 206,
+              "y1": 391,
+              "x2": 700,
+              "y2": 439
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 214,
+              "y1": 542,
+              "x2": 487,
+              "y2": 584
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 221,
+              "y1": 673,
+              "x2": 638,
+              "y2": 726
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-093",
+      "split": "evaluation",
+      "family": "dossier-stack-10",
+      "group": "blurred",
+      "seed": 2026129993,
+      "path": "evaluation/evaluation-093.png",
+      "sha256": "f91a208ce3b5023c49389344082c8e95441e0bcbd21de16fc479346fc0f84434",
+      "width": 1600,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 246,
+              "x2": 400,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 386,
+              "x2": 705,
+              "y2": 408
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 526,
+              "x2": 484,
+              "y2": 553
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 665,
+              "x2": 628,
+              "y2": 695
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-094",
+      "split": "evaluation",
+      "family": "dossier-stack-10",
+      "group": "low_resolution",
+      "seed": 2026129994,
+      "path": "evaluation/evaluation-094.png",
+      "sha256": "b3c2b04a4cbf392a168181c53c7348a6d1f5cc69be66ed572a21dfd88cb0dd5d",
+      "width": 720,
+      "height": 468,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 95,
+              "y1": 110,
+              "x2": 180,
+              "y2": 121
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 95,
+              "y1": 173,
+              "x2": 318,
+              "y2": 184
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 95,
+              "y1": 236,
+              "x2": 218,
+              "y2": 249
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 95,
+              "y1": 299,
+              "x2": 283,
+              "y2": 313
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-095",
+      "split": "evaluation",
+      "family": "dossier-stack-10",
+      "group": "low_contrast",
+      "seed": 2026129995,
+      "path": "evaluation/evaluation-095.png",
+      "sha256": "97ff9bfc8a6eea21a390ab700e7ba8934c17e4472ddcad2e5b3aa16aceeb2b3f",
+      "width": 1600,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 246,
+              "x2": 400,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 386,
+              "x2": 705,
+              "y2": 408
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 526,
+              "x2": 484,
+              "y2": 553
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 665,
+              "x2": 628,
+              "y2": 695
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-096",
+      "split": "evaluation",
+      "family": "dossier-stack-10",
+      "group": "jpeg",
+      "seed": 2026129996,
+      "path": "evaluation/evaluation-096.jpg",
+      "sha256": "fcd7dab61607504bd4873876ad7871a376204c9573bbd16b7c5f7037a660a511",
+      "width": 1600,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 246,
+              "x2": 400,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 386,
+              "x2": 705,
+              "y2": 408
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 526,
+              "x2": 484,
+              "y2": 553
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 665,
+              "x2": 628,
+              "y2": 695
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-097",
+      "split": "evaluation",
+      "family": "dossier-stack-10",
+      "group": "multiline",
+      "seed": 2026129997,
+      "path": "evaluation/evaluation-097.png",
+      "sha256": "9e9898678feafd8d989df777df0a4719cd9d2901c76e1cbca88304975b3980a3",
+      "width": 1600,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 246,
+              "x2": 400,
+              "y2": 268
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 386,
+              "x2": 511,
+              "y2": 408
+            },
+            {
+              "x1": 213,
+              "y1": 428,
+              "x2": 399,
+              "y2": 450
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 526,
+              "x2": 484,
+              "y2": 553
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 213,
+              "y1": 665,
+              "x2": 424,
+              "y2": 688
+            },
+            {
+              "x1": 213,
+              "y1": 707,
+              "x2": 417,
+              "y2": 737
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-098",
+      "split": "evaluation",
+      "family": "dossier-stack-10",
+      "group": "negative",
+      "seed": 2026129998,
+      "path": "evaluation/evaluation-098.png",
+      "sha256": "9d4087fe7f31f5d72c86f5df48933723dfc98c2f2a1186f43de55d7368afe5cb",
+      "width": 1600,
+      "height": 1040,
+      "expected": []
+    },
+    {
+      "id": "evaluation-099",
+      "split": "evaluation",
+      "family": "dossier-stack-11",
+      "group": "normal",
+      "seed": 2026129999,
+      "path": "evaluation/evaluation-099.png",
+      "sha256": "4293634f2b1d401e3ee627cc67172384d24badcb55d3b0ce29ebb5ecc86321f3",
+      "width": 1624,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 247,
+              "x2": 441,
+              "y2": 269
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 387,
+              "x2": 759,
+              "y2": 409
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 527,
+              "x2": 527,
+              "y2": 554
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 666,
+              "x2": 675,
+              "y2": 696
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-100",
+      "split": "evaluation",
+      "family": "dossier-stack-11",
+      "group": "rotated",
+      "seed": 2026130000,
+      "path": "evaluation/evaluation-100.png",
+      "sha256": "26a1cd0825c00a4cad03e4703fe949b1521005d0625c91592ec387b39df83889",
+      "width": 1040,
+      "height": 1624,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 771,
+              "y1": 243,
+              "x2": 793,
+              "y2": 441
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 631,
+              "y1": 243,
+              "x2": 653,
+              "y2": 759
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 486,
+              "y1": 243,
+              "x2": 513,
+              "y2": 527
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 344,
+              "y1": 243,
+              "x2": 374,
+              "y2": 675
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-101",
+      "split": "evaluation",
+      "family": "dossier-stack-11",
+      "group": "skewed",
+      "seed": 2026130001,
+      "path": "evaluation/evaluation-101.png",
+      "sha256": "9e10aaa92bd5aeb1e07d34dba3ddb9bfc1e0bcc9cb46b494a705a07a3ec457a6",
+      "width": 1624,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 261,
+              "y1": 207,
+              "x2": 461,
+              "y2": 244
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 252,
+              "y1": 347,
+              "x2": 769,
+              "y2": 406
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 242,
+              "y1": 487,
+              "x2": 528,
+              "y2": 535
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 232,
+              "y1": 625,
+              "x2": 666,
+              "y2": 687
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-102",
+      "split": "evaluation",
+      "family": "dossier-stack-11",
+      "group": "blurred",
+      "seed": 2026130002,
+      "path": "evaluation/evaluation-102.png",
+      "sha256": "2609c0d72d58736c8138eae6e5c1cc3622686f9dbf45be166184629d3c30e33e",
+      "width": 1624,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 247,
+              "x2": 441,
+              "y2": 269
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 387,
+              "x2": 759,
+              "y2": 409
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 527,
+              "x2": 527,
+              "y2": 554
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 666,
+              "x2": 675,
+              "y2": 696
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-103",
+      "split": "evaluation",
+      "family": "dossier-stack-11",
+      "group": "low_resolution",
+      "seed": 2026130003,
+      "path": "evaluation/evaluation-103.png",
+      "sha256": "66e79f6a2e777d3a3e96b3dc5df4d6889b0b783245694da95f8d090bac49fe1f",
+      "width": 730,
+      "height": 468,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 109,
+              "y1": 111,
+              "x2": 199,
+              "y2": 122
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 109,
+              "y1": 174,
+              "x2": 342,
+              "y2": 185
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 109,
+              "y1": 237,
+              "x2": 238,
+              "y2": 250
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 109,
+              "y1": 299,
+              "x2": 304,
+              "y2": 314
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-104",
+      "split": "evaluation",
+      "family": "dossier-stack-11",
+      "group": "low_contrast",
+      "seed": 2026130004,
+      "path": "evaluation/evaluation-104.png",
+      "sha256": "512707adea8df9f85d59078217c28315b872ee796dfa9dd97cf29356906167f1",
+      "width": 1624,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 247,
+              "x2": 441,
+              "y2": 269
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 387,
+              "x2": 759,
+              "y2": 409
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 527,
+              "x2": 527,
+              "y2": 554
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 666,
+              "x2": 675,
+              "y2": 696
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-105",
+      "split": "evaluation",
+      "family": "dossier-stack-11",
+      "group": "jpeg",
+      "seed": 2026130005,
+      "path": "evaluation/evaluation-105.jpg",
+      "sha256": "a52c4476381a9bbb0534ee3489bdbdc9225b2814c4b66f71338fbc3776315c22",
+      "width": 1624,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 247,
+              "x2": 441,
+              "y2": 269
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 387,
+              "x2": 759,
+              "y2": 409
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 527,
+              "x2": 527,
+              "y2": 554
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 666,
+              "x2": 675,
+              "y2": 696
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-106",
+      "split": "evaluation",
+      "family": "dossier-stack-11",
+      "group": "multiline",
+      "seed": 2026130006,
+      "path": "evaluation/evaluation-106.png",
+      "sha256": "a8a7ecf8e2ef2e219f52f9dd2a08124973b645cee6cb5f4fd7973ac295fd5855",
+      "width": 1624,
+      "height": 1040,
+      "expected": [
+        {
+          "kind": "tckn",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 247,
+              "x2": 441,
+              "y2": 269
+            }
+          ]
+        },
+        {
+          "kind": "iban_tr",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 387,
+              "x2": 555,
+              "y2": 409
+            },
+            {
+              "x1": 243,
+              "y1": 429,
+              "x2": 439,
+              "y2": 451
+            }
+          ]
+        },
+        {
+          "kind": "phone_tr",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 527,
+              "x2": 527,
+              "y2": 554
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "boxes": [
+            {
+              "x1": 243,
+              "y1": 666,
+              "x2": 465,
+              "y2": 689
+            },
+            {
+              "x1": 243,
+              "y1": 708,
+              "x2": 453,
+              "y2": 738
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-107",
+      "split": "evaluation",
+      "family": "dossier-stack-11",
+      "group": "negative",
+      "seed": 2026130007,
+      "path": "evaluation/evaluation-107.png",
+      "sha256": "c26a969d4dd3f5486af3c3b478f5586d7188bc1a3a94611150d99a6f7dbedadf",
+      "width": 1624,
+      "height": 1040,
+      "expected": []
+    }
+  ]
+}

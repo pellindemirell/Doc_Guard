@@ -1,0 +1,7904 @@
+{
+  "split": "evaluation",
+  "commit": "b53db506893496f9e62ca51735cedc1366e4bf0b",
+  "environment": {
+    "python": "3.13.14",
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel Core i7-13700H",
+    "logical_cpus": 20,
+    "ram_gib": 31.7,
+    "tesseract": {
+      "version": "5.5.3.20260724",
+      "languages": [
+        "eng",
+        "tur"
+      ]
+    },
+    "OMP_THREAD_LIMIT": "1",
+    "memory_method": "10ms sampled process-tree RSS"
+  },
+  "scoring": "unchanged scripts.evaluate.score: same-kind union IoU>=0.5, one-to-one",
+  "manifest_sha256": "0903b745e2ae7fe5000e4c7af7442380e106356be6b038909ac9a98091e08db2",
+  "profiles": {
+    "baseline": {
+      "documents": 108,
+      "overall": {
+        "tp": 302,
+        "fp": 4,
+        "fn": 82,
+        "precision": 0.9869281045751634,
+        "recall": 0.7864583333333334,
+        "f1": 0.8753623188405797
+      },
+      "by_kind": {
+        "tckn": {
+          "tp": 84,
+          "fp": 0,
+          "fn": 12,
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1": 0.9333333333333333
+        },
+        "iban_tr": {
+          "tp": 71,
+          "fp": 1,
+          "fn": 25,
+          "precision": 0.9861111111111112,
+          "recall": 0.7395833333333334,
+          "f1": 0.8452380952380952
+        },
+        "phone_tr": {
+          "tp": 83,
+          "fp": 1,
+          "fn": 13,
+          "precision": 0.9880952380952381,
+          "recall": 0.8645833333333334,
+          "f1": 0.9222222222222223
+        },
+        "email": {
+          "tp": 64,
+          "fp": 2,
+          "fn": 32,
+          "precision": 0.9696969696969697,
+          "recall": 0.6666666666666666,
+          "f1": 0.7901234567901234
+        }
+      },
+      "by_quality": {
+        "normal": {
+          "documents": 12,
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.9791666666666666,
+          "f1": 0.9894736842105263,
+          "p50_seconds": 0.38569230000030075,
+          "p95_seconds": 0.42730959000018626
+        },
+        "rotated": {
+          "documents": 12,
+          "tp": 0,
+          "fp": 0,
+          "fn": 48,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "p50_seconds": 0.5689990000005309,
+          "p95_seconds": 0.6625121849998777
+        },
+        "skewed": {
+          "documents": 12,
+          "tp": 47,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.9791666666666666,
+          "recall": 0.9791666666666666,
+          "f1": 0.9791666666666666,
+          "p50_seconds": 0.3837504500002069,
+          "p95_seconds": 0.410119764999763
+        },
+        "blurred": {
+          "documents": 12,
+          "tp": 45,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.9574468085106383,
+          "recall": 0.9375,
+          "f1": 0.9473684210526315,
+          "p50_seconds": 0.401504450000175,
+          "p95_seconds": 0.45829732500010323
+        },
+        "low_resolution": {
+          "documents": 12,
+          "tp": 47,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.9791666666666666,
+          "recall": 0.9791666666666666,
+          "f1": 0.9791666666666666,
+          "p50_seconds": 0.2826932500001931,
+          "p95_seconds": 0.3103189800001019
+        },
+        "low_contrast": {
+          "documents": 12,
+          "tp": 45,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1.0,
+          "recall": 0.9375,
+          "f1": 0.967741935483871,
+          "p50_seconds": 0.3920477000001483,
+          "p95_seconds": 0.4514906149997387
+        },
+        "jpeg": {
+          "documents": 12,
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.9791666666666666,
+          "f1": 0.9894736842105263,
+          "p50_seconds": 0.40487595000013243,
+          "p95_seconds": 0.43940140500021696
+        },
+        "multiline": {
+          "documents": 12,
+          "tp": 24,
+          "fp": 0,
+          "fn": 24,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "p50_seconds": 0.38608250000015687,
+          "p95_seconds": 0.44165034499992545
+        },
+        "negative": {
+          "documents": 12,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "p50_seconds": 0.35256859999981316,
+          "p95_seconds": 0.3849031199997171
+        }
+      },
+      "geometry": {
+        "expected_pixels": 3737823,
+        "covered_pixels": 2843717,
+        "redacted_pixels": 3493201,
+        "excess_pixels": 649484,
+        "coverage": 0.7607949868145174,
+        "excess_fraction": 0.18592803563264754
+      },
+      "p50_seconds": 0.3865996000004088,
+      "p95_seconds": 0.5718056500004876,
+      "sampled_peak_tree_rss_bytes": 166051840,
+      "ocr_errors": 0,
+      "records": [
+        {
+          "id": "evaluation-000",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 22255,
+            "redacted_pixels": 28283,
+            "excess_pixels": 6028
+          },
+          "seconds": 0.3407649000000674,
+          "peak_rss": 159150080,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-001",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.5783545000003869,
+          "peak_rss": 158257152,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-002",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 54296,
+            "covered_pixels": 52598,
+            "redacted_pixels": 56884,
+            "excess_pixels": 4286
+          },
+          "seconds": 0.3443155000004481,
+          "peak_rss": 158216192,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-003",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34661,
+            "redacted_pixels": 46110,
+            "excess_pixels": 11449
+          },
+          "seconds": 0.38983680000001186,
+          "peak_rss": 159797248,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-004",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 7594,
+            "covered_pixels": 7594,
+            "redacted_pixels": 14852,
+            "excess_pixels": 7258
+          },
+          "seconds": 0.26122549999945477,
+          "peak_rss": 141221888,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-005",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 20716,
+            "redacted_pixels": 26364,
+            "excess_pixels": 5648
+          },
+          "seconds": 0.3815150000000358,
+          "peak_rss": 160542720,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-006",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34705,
+            "redacted_pixels": 43331,
+            "excess_pixels": 8626
+          },
+          "seconds": 0.392712500000016,
+          "peak_rss": 160133120,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-007",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 33052,
+            "covered_pixels": 11431,
+            "redacted_pixels": 14367,
+            "excess_pixels": 2936
+          },
+          "seconds": 0.3831679000004442,
+          "peak_rss": 160854016,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-008",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.34179800000038085,
+          "peak_rss": 160956416,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-009",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 45227,
+            "excess_pixels": 8891
+          },
+          "seconds": 0.3355867999998736,
+          "peak_rss": 161226752,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-010",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.4215724000005139,
+          "peak_rss": 161607680,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-011",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 67950,
+            "covered_pixels": 54806,
+            "redacted_pixels": 59652,
+            "excess_pixels": 4846
+          },
+          "seconds": 0.4002246000000014,
+          "peak_rss": 158527488,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-012",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 48346,
+            "excess_pixels": 12010
+          },
+          "seconds": 0.37001150000014604,
+          "peak_rss": 160366592,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-013",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 8155,
+            "covered_pixels": 7817,
+            "redacted_pixels": 10933,
+            "excess_pixels": 3116
+          },
+          "seconds": 0.31505029999971157,
+          "peak_rss": 142041088,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-014",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 34716,
+            "redacted_pixels": 43214,
+            "excess_pixels": 8498
+          },
+          "seconds": 0.3934246999997413,
+          "peak_rss": 161439744,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-015",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 45227,
+            "excess_pixels": 8891
+          },
+          "seconds": 0.4010804999998072,
+          "peak_rss": 161026048,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-016",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 34606,
+            "covered_pixels": 10404,
+            "redacted_pixels": 12997,
+            "excess_pixels": 2593
+          },
+          "seconds": 0.3607030000002851,
+          "peak_rss": 161734656,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-017",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.3395719999998619,
+          "peak_rss": 161849344,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-018",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 40130,
+            "redacted_pixels": 49160,
+            "excess_pixels": 9030
+          },
+          "seconds": 0.34498749999966094,
+          "peak_rss": 161751040,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-019",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.5963903999991089,
+          "peak_rss": 159571968,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-020",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 82710,
+            "covered_pixels": 80701,
+            "redacted_pixels": 84316,
+            "excess_pixels": 3615
+          },
+          "seconds": 0.36584380000022065,
+          "peak_rss": 159473664,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-021",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 38313,
+            "redacted_pixels": 51214,
+            "excess_pixels": 12901
+          },
+          "seconds": 0.45758699999987584,
+          "peak_rss": 161239040,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-022",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 8894,
+            "covered_pixels": 8894,
+            "redacted_pixels": 12917,
+            "excess_pixels": 4023
+          },
+          "seconds": 0.28068160000020725,
+          "peak_rss": 142483456,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-023",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 40034,
+            "redacted_pixels": 48980,
+            "excess_pixels": 8946
+          },
+          "seconds": 0.3801108999996359,
+          "peak_rss": 162111488,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-024",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 40130,
+            "redacted_pixels": 49195,
+            "excess_pixels": 9065
+          },
+          "seconds": 0.4332216000002518,
+          "peak_rss": 161849344,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-025",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 38138,
+            "covered_pixels": 13046,
+            "redacted_pixels": 16115,
+            "excess_pixels": 3069
+          },
+          "seconds": 0.3819241000001057,
+          "peak_rss": 161759232,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-026",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.35112870000011753,
+          "peak_rss": 161591296,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-027",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 42291,
+            "redacted_pixels": 51739,
+            "excess_pixels": 9448
+          },
+          "seconds": 0.4009538000000248,
+          "peak_rss": 161992704,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-028",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.658604700000069,
+          "peak_rss": 158822400,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-029",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 66330,
+            "covered_pixels": 65690,
+            "redacted_pixels": 75950,
+            "excess_pixels": 10260
+          },
+          "seconds": 0.3853980000003503,
+          "peak_rss": 159797248,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-030",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 42291,
+            "redacted_pixels": 54720,
+            "excess_pixels": 12429
+          },
+          "seconds": 0.3525169000004098,
+          "peak_rss": 161771520,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-031",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 9065,
+            "covered_pixels": 9051,
+            "redacted_pixels": 13085,
+            "excess_pixels": 4034
+          },
+          "seconds": 0.30473739999979443,
+          "peak_rss": 141795328,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-032",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 26979,
+            "redacted_pixels": 33565,
+            "excess_pixels": 6586
+          },
+          "seconds": 0.39067070000055537,
+          "peak_rss": 162238464,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-033",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 42291,
+            "redacted_pixels": 51774,
+            "excess_pixels": 9483
+          },
+          "seconds": 0.4124590999999782,
+          "peak_rss": 161550336,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-034",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 40179,
+            "covered_pixels": 13803,
+            "redacted_pixels": 17010,
+            "excess_pixels": 3207
+          },
+          "seconds": 0.35321770000064134,
+          "peak_rss": 162000896,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-035",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.3540084999995088,
+          "peak_rss": 162938880,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-036",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 44416,
+            "redacted_pixels": 53988,
+            "excess_pixels": 9572
+          },
+          "seconds": 0.3904640000000654,
+          "peak_rss": 163155968,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-037",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.41035180000017135,
+          "peak_rss": 163766272,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-038",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 81247,
+            "covered_pixels": 76604,
+            "redacted_pixels": 81344,
+            "excess_pixels": 4740
+          },
+          "seconds": 0.41548319999947125,
+          "peak_rss": 160997376,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-039",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 44416,
+            "redacted_pixels": 56998,
+            "excess_pixels": 12582
+          },
+          "seconds": 0.4096804000000702,
+          "peak_rss": 162967552,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-040",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 9579,
+            "covered_pixels": 9579,
+            "redacted_pixels": 13695,
+            "excess_pixels": 4116
+          },
+          "seconds": 0.3064479000004212,
+          "peak_rss": 142434304,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-041",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 44292,
+            "redacted_pixels": 53766,
+            "excess_pixels": 9474
+          },
+          "seconds": 0.39061970000057045,
+          "peak_rss": 163397632,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-042",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 44316,
+            "redacted_pixels": 53802,
+            "excess_pixels": 9486
+          },
+          "seconds": 0.3565638999998555,
+          "peak_rss": 162394112,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-043",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 42279,
+            "covered_pixels": 14618,
+            "redacted_pixels": 17863,
+            "excess_pixels": 3245
+          },
+          "seconds": 0.35953520000020944,
+          "peak_rss": 162541568,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-044",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.34717319999981555,
+          "peak_rss": 162545664,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-045",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34705,
+            "redacted_pixels": 46631,
+            "excess_pixels": 11926
+          },
+          "seconds": 0.3866451000003508,
+          "peak_rss": 163217408,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-046",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.6043225000003076,
+          "peak_rss": 160047104,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-047",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 72803,
+            "covered_pixels": 71635,
+            "redacted_pixels": 79422,
+            "excess_pixels": 7787
+          },
+          "seconds": 0.38210290000006353,
+          "peak_rss": 160337920,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-048",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 1
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 33149,
+            "redacted_pixels": 56804,
+            "excess_pixels": 23655
+          },
+          "seconds": 0.3585571000003256,
+          "peak_rss": 162013184,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-049",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 7619,
+            "covered_pixels": 7619,
+            "redacted_pixels": 11625,
+            "excess_pixels": 4006
+          },
+          "seconds": 0.2868551999999909,
+          "peak_rss": 142708736,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-050",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34639,
+            "redacted_pixels": 46491,
+            "excess_pixels": 11852
+          },
+          "seconds": 0.3854022999994413,
+          "peak_rss": 163385344,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-051",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34558,
+            "redacted_pixels": 42990,
+            "excess_pixels": 8432
+          },
+          "seconds": 0.3924365000002581,
+          "peak_rss": 163225600,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-052",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 33052,
+            "covered_pixels": 11431,
+            "redacted_pixels": 14367,
+            "excess_pixels": 2936
+          },
+          "seconds": 0.4365211999993335,
+          "peak_rss": 163233792,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-053",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.3781865999999354,
+          "peak_rss": 163209216,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-054",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 34716,
+            "redacted_pixels": 43214,
+            "excess_pixels": 8498
+          },
+          "seconds": 0.3784296000003451,
+          "peak_rss": 163713024,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-055",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.5593299000001934,
+          "peak_rss": 160043008,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-056",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 58070,
+            "covered_pixels": 55870,
+            "redacted_pixels": 59440,
+            "excess_pixels": 3570
+          },
+          "seconds": 0.36025249999966036,
+          "peak_rss": 161054720,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-057",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 48278,
+            "excess_pixels": 11942
+          },
+          "seconds": 0.4120136999999886,
+          "peak_rss": 162955264,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-058",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 8155,
+            "covered_pixels": 7817,
+            "redacted_pixels": 10951,
+            "excess_pixels": 3134
+          },
+          "seconds": 0.27549920000001293,
+          "peak_rss": 142385152,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-059",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 45227,
+            "excess_pixels": 8891
+          },
+          "seconds": 0.3617094999999608,
+          "peak_rss": 163385344,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-060",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 45227,
+            "excess_pixels": 8891
+          },
+          "seconds": 0.3635710000007748,
+          "peak_rss": 162508800,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-061",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 34606,
+            "covered_pixels": 11916,
+            "redacted_pixels": 14878,
+            "excess_pixels": 2962
+          },
+          "seconds": 0.39609870000003866,
+          "peak_rss": 163684352,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-062",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.3620475000006991,
+          "peak_rss": 163819520,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-063",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 40130,
+            "redacted_pixels": 49160,
+            "excess_pixels": 9030
+          },
+          "seconds": 0.407131500000105,
+          "peak_rss": 163819520,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-064",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.4430350000002363,
+          "peak_rss": 164237312,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-065",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 72667,
+            "covered_pixels": 71671,
+            "redacted_pixels": 80324,
+            "excess_pixels": 8653
+          },
+          "seconds": 0.3964752000001681,
+          "peak_rss": 160927744,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-066",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 40130,
+            "redacted_pixels": 52044,
+            "excess_pixels": 11914
+          },
+          "seconds": 0.4246804999993401,
+          "peak_rss": 163147776,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-067",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 8894,
+            "covered_pixels": 8894,
+            "redacted_pixels": 12917,
+            "excess_pixels": 4023
+          },
+          "seconds": 0.27828860000045097,
+          "peak_rss": 142295040,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-068",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 40130,
+            "redacted_pixels": 52755,
+            "excess_pixels": 12625
+          },
+          "seconds": 0.444354199999907,
+          "peak_rss": 163880960,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-069",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 40130,
+            "redacted_pixels": 49160,
+            "excess_pixels": 9030
+          },
+          "seconds": 0.3790078000001813,
+          "peak_rss": 163258368,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-070",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 38138,
+            "covered_pixels": 13046,
+            "redacted_pixels": 16115,
+            "excess_pixels": 3069
+          },
+          "seconds": 0.421459600000162,
+          "peak_rss": 163876864,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-071",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.3381358000006003,
+          "peak_rss": 163860480,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-072",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 42291,
+            "redacted_pixels": 51739,
+            "excess_pixels": 9448
+          },
+          "seconds": 0.45197170000028564,
+          "peak_rss": 164048896,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-073",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.6672879999996439,
+          "peak_rss": 161026048,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-074",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 89241,
+            "covered_pixels": 84184,
+            "redacted_pixels": 88662,
+            "excess_pixels": 4478
+          },
+          "seconds": 0.37746640000023035,
+          "peak_rss": 161583104,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-075",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 25080,
+            "redacted_pixels": 34622,
+            "excess_pixels": 9542
+          },
+          "seconds": 0.45916550000038114,
+          "peak_rss": 164003840,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-076",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 9051,
+            "covered_pixels": 9051,
+            "redacted_pixels": 13102,
+            "excess_pixels": 4051
+          },
+          "seconds": 0.2643263999998453,
+          "peak_rss": 143630336,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-077",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 26979,
+            "redacted_pixels": 33595,
+            "excess_pixels": 6616
+          },
+          "seconds": 0.4140385000000606,
+          "peak_rss": 164294656,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-078",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 26979,
+            "redacted_pixels": 33600,
+            "excess_pixels": 6621
+          },
+          "seconds": 0.44695450000017445,
+          "peak_rss": 163913728,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-079",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 40179,
+            "covered_pixels": 13803,
+            "redacted_pixels": 16975,
+            "excess_pixels": 3172
+          },
+          "seconds": 0.39292420000037964,
+          "peak_rss": 164544512,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-080",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.3497758999992584,
+          "peak_rss": 164474880,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-081",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 44292,
+            "redacted_pixels": 53766,
+            "excess_pixels": 9474
+          },
+          "seconds": 0.3847395000002507,
+          "peak_rss": 165007360,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-082",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.559643500000675,
+          "peak_rss": 162344960,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-083",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 69944,
+            "covered_pixels": 68695,
+            "redacted_pixels": 78192,
+            "excess_pixels": 9497
+          },
+          "seconds": 0.4057315000000017,
+          "peak_rss": 162996224,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-084",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 44416,
+            "redacted_pixels": 56998,
+            "excess_pixels": 12582
+          },
+          "seconds": 0.3780230999991545,
+          "peak_rss": 165089280,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-085",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 9579,
+            "covered_pixels": 9579,
+            "redacted_pixels": 13695,
+            "excess_pixels": 4116
+          },
+          "seconds": 0.2847049000001789,
+          "peak_rss": 142741504,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-086",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 44416,
+            "redacted_pixels": 57772,
+            "excess_pixels": 13356
+          },
+          "seconds": 0.46021289999953297,
+          "peak_rss": 164655104,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-087",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 44416,
+            "redacted_pixels": 53988,
+            "excess_pixels": 9572
+          },
+          "seconds": 0.4138923000000432,
+          "peak_rss": 165085184,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-088",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 42279,
+            "covered_pixels": 14618,
+            "redacted_pixels": 17863,
+            "excess_pixels": 3245
+          },
+          "seconds": 0.44791930000064895,
+          "peak_rss": 165040128,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-089",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.3773021000006338,
+          "peak_rss": 164880384,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-090",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34705,
+            "redacted_pixels": 46631,
+            "excess_pixels": 11926
+          },
+          "seconds": 0.34042589999990014,
+          "peak_rss": 164986880,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-091",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.4328200999998444,
+          "peak_rss": 165855232,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-092",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 63516,
+            "covered_pixels": 60415,
+            "redacted_pixels": 65583,
+            "excess_pixels": 5168
+          },
+          "seconds": 0.39264879999973346,
+          "peak_rss": 162476032,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-093",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34705,
+            "redacted_pixels": 46290,
+            "excess_pixels": 11585
+          },
+          "seconds": 0.39332850000027975,
+          "peak_rss": 164421632,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-094",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 7619,
+            "covered_pixels": 7619,
+            "redacted_pixels": 11644,
+            "excess_pixels": 4025
+          },
+          "seconds": 0.30355599999984406,
+          "peak_rss": 143486976,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-095",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34705,
+            "redacted_pixels": 43295,
+            "excess_pixels": 8590
+          },
+          "seconds": 0.39440490000015416,
+          "peak_rss": 165367808,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-096",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34705,
+            "redacted_pixels": 46631,
+            "excess_pixels": 11926
+          },
+          "seconds": 0.40867140000045765,
+          "peak_rss": 165634048,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-097",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 33052,
+            "covered_pixels": 11431,
+            "redacted_pixels": 14367,
+            "excess_pixels": 2936
+          },
+          "seconds": 0.38655410000046686,
+          "peak_rss": 165421056,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-098",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.35786819999975705,
+          "peak_rss": 165441536,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-099",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 45227,
+            "excess_pixels": 8891
+          },
+          "seconds": 0.3890127999993638,
+          "peak_rss": 165732352,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-100",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.5880519000002096,
+          "peak_rss": 163004416,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-101",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 78539,
+            "covered_pixels": 77320,
+            "redacted_pixels": 83010,
+            "excess_pixels": 5690
+          },
+          "seconds": 0.3324972999998863,
+          "peak_rss": 162832384,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-102",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 54003,
+            "excess_pixels": 17667
+          },
+          "seconds": 0.4174855999999636,
+          "peak_rss": 164962304,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-103",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 8155,
+            "covered_pixels": 8155,
+            "redacted_pixels": 11418,
+            "excess_pixels": 3263
+          },
+          "seconds": 0.25470919999952457,
+          "peak_rss": 143499264,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-104",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 45260,
+            "excess_pixels": 8924
+          },
+          "seconds": 0.41489069999988715,
+          "peak_rss": 165773312,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-105",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 45227,
+            "excess_pixels": 8891
+          },
+          "seconds": 0.4115068999999494,
+          "peak_rss": 165433344,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-106",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          },
+          "areas": {
+            "expected_pixels": 34606,
+            "covered_pixels": 12024,
+            "redacted_pixels": 15043,
+            "excess_pixels": 3019
+          },
+          "seconds": 0.3856108999998469,
+          "peak_rss": 165793792,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-107",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 0.39311219999945024,
+          "peak_rss": 166051840,
+          "ocr_error": false
+        }
+      ]
+    },
+    "selected": {
+      "documents": 108,
+      "overall": {
+        "tp": 384,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "by_kind": {
+        "tckn": {
+          "tp": 96,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "iban_tr": {
+          "tp": 96,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "phone_tr": {
+          "tp": 96,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "email": {
+          "tp": 96,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "by_quality": {
+        "normal": {
+          "documents": 12,
+          "tp": 48,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "p50_seconds": 1.3259381500001837,
+          "p95_seconds": 1.4615562799999224
+        },
+        "rotated": {
+          "documents": 12,
+          "tp": 48,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "p50_seconds": 2.919784250000248,
+          "p95_seconds": 3.147539595000171
+        },
+        "skewed": {
+          "documents": 12,
+          "tp": 48,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "p50_seconds": 1.805737699999554,
+          "p95_seconds": 1.9878263349996814
+        },
+        "blurred": {
+          "documents": 12,
+          "tp": 48,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "p50_seconds": 1.4220822000002045,
+          "p95_seconds": 1.8519385349998172
+        },
+        "low_resolution": {
+          "documents": 12,
+          "tp": 48,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "p50_seconds": 1.4269454999998743,
+          "p95_seconds": 1.6640657799999643
+        },
+        "low_contrast": {
+          "documents": 12,
+          "tp": 48,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "p50_seconds": 1.4068380499998057,
+          "p95_seconds": 1.5010272600002281
+        },
+        "jpeg": {
+          "documents": 12,
+          "tp": 48,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "p50_seconds": 1.4142749000002368,
+          "p95_seconds": 1.6085460449997755
+        },
+        "multiline": {
+          "documents": 12,
+          "tp": 48,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "p50_seconds": 1.3342589999997472,
+          "p95_seconds": 1.5385854299999664
+        },
+        "negative": {
+          "documents": 12,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "p50_seconds": 1.2552246000000196,
+          "p95_seconds": 1.3904967649995796
+        }
+      },
+      "geometry": {
+        "expected_pixels": 3737823,
+        "covered_pixels": 3734162,
+        "redacted_pixels": 4729362,
+        "excess_pixels": 995200,
+        "coverage": 0.9990205528726213,
+        "excess_fraction": 0.2104300749234252
+      },
+      "p50_seconds": 1.4152552999998989,
+      "p95_seconds": 2.919807665000235,
+      "sampled_peak_tree_rss_bytes": 181686272,
+      "ocr_errors": 0,
+      "records": [
+        {
+          "id": "evaluation-000",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34705,
+            "redacted_pixels": 46675,
+            "excess_pixels": 11970
+          },
+          "seconds": 1.0544746999994459,
+          "peak_rss": 161652736,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-001",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34624,
+            "redacted_pixels": 43166,
+            "excess_pixels": 8542
+          },
+          "seconds": 2.9198623000002044,
+          "peak_rss": 174682112,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-002",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 54296,
+            "covered_pixels": 54296,
+            "redacted_pixels": 68763,
+            "excess_pixels": 14467
+          },
+          "seconds": 1.5901451999998244,
+          "peak_rss": 167608320,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-003",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34661,
+            "redacted_pixels": 47854,
+            "excess_pixels": 13193
+          },
+          "seconds": 1.3685749000005671,
+          "peak_rss": 162406400,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-004",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 7594,
+            "covered_pixels": 7594,
+            "redacted_pixels": 11187,
+            "excess_pixels": 3593
+          },
+          "seconds": 1.561887900000329,
+          "peak_rss": 158752768,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-005",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34705,
+            "redacted_pixels": 46659,
+            "excess_pixels": 11954
+          },
+          "seconds": 1.2541203999999198,
+          "peak_rss": 161890304,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-006",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34705,
+            "redacted_pixels": 45078,
+            "excess_pixels": 10373
+          },
+          "seconds": 1.3582366000000548,
+          "peak_rss": 162328576,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-007",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 33052,
+            "covered_pixels": 33052,
+            "redacted_pixels": 41858,
+            "excess_pixels": 8806
+          },
+          "seconds": 1.3748233999995136,
+          "peak_rss": 162263040,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-008",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 1.2498814999999013,
+          "peak_rss": 162246656,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-009",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 45283,
+            "excess_pixels": 8947
+          },
+          "seconds": 1.27947309999945,
+          "peak_rss": 162721792,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-010",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 45352,
+            "excess_pixels": 9016
+          },
+          "seconds": 2.7783925000003364,
+          "peak_rss": 174440448,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-011",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 67950,
+            "covered_pixels": 67864,
+            "redacted_pixels": 79052,
+            "excess_pixels": 11188
+          },
+          "seconds": 1.7914112999997087,
+          "peak_rss": 169185280,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-012",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 50647,
+            "excess_pixels": 14311
+          },
+          "seconds": 1.4184370000002673,
+          "peak_rss": 162021376,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-013",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 8155,
+            "covered_pixels": 8155,
+            "redacted_pixels": 11419,
+            "excess_pixels": 3264
+          },
+          "seconds": 1.3033040000000256,
+          "peak_rss": 159264768,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-014",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 45260,
+            "excess_pixels": 8924
+          },
+          "seconds": 1.3479753999999957,
+          "peak_rss": 163131392,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-015",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 47511,
+            "excess_pixels": 11175
+          },
+          "seconds": 1.5682159000007232,
+          "peak_rss": 163717120,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-016",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34606,
+            "covered_pixels": 34518,
+            "redacted_pixels": 43598,
+            "excess_pixels": 9080
+          },
+          "seconds": 1.4535050000004048,
+          "peak_rss": 163450880,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-017",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 1.434409699999378,
+          "peak_rss": 163737600,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-018",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 40130,
+            "redacted_pixels": 49234,
+            "excess_pixels": 9104
+          },
+          "seconds": 1.3975497999999789,
+          "peak_rss": 163799040,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-019",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 40130,
+            "redacted_pixels": 49234,
+            "excess_pixels": 9104
+          },
+          "seconds": 1.234281099999862,
+          "peak_rss": 175685632,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-020",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 82710,
+            "covered_pixels": 82596,
+            "redacted_pixels": 94290,
+            "excess_pixels": 11694
+          },
+          "seconds": 1.7776251999994201,
+          "peak_rss": 169476096,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-021",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 40077,
+            "redacted_pixels": 54384,
+            "excess_pixels": 14307
+          },
+          "seconds": 1.9647722999998223,
+          "peak_rss": 163389440,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-022",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 8894,
+            "covered_pixels": 8894,
+            "redacted_pixels": 12917,
+            "excess_pixels": 4023
+          },
+          "seconds": 1.214361800000006,
+          "peak_rss": 160264192,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-023",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 40058,
+            "redacted_pixels": 49045,
+            "excess_pixels": 8987
+          },
+          "seconds": 1.3840148999997837,
+          "peak_rss": 163950592,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-024",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 40130,
+            "redacted_pixels": 51035,
+            "excess_pixels": 10905
+          },
+          "seconds": 1.4242847000004986,
+          "peak_rss": 164265984,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-025",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 38138,
+            "covered_pixels": 38138,
+            "redacted_pixels": 47429,
+            "excess_pixels": 9291
+          },
+          "seconds": 1.2716025999998237,
+          "peak_rss": 163426304,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-026",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 1.224568200000249,
+          "peak_rss": 163274752,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-027",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 42291,
+            "redacted_pixels": 51839,
+            "excess_pixels": 9548
+          },
+          "seconds": 1.4120735999995304,
+          "peak_rss": 163815424,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-028",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 42291,
+            "redacted_pixels": 51834,
+            "excess_pixels": 9543
+          },
+          "seconds": 3.1247025000002395,
+          "peak_rss": 176832512,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-029",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 66330,
+            "covered_pixels": 66330,
+            "redacted_pixels": 81090,
+            "excess_pixels": 14760
+          },
+          "seconds": 2.022573299999749,
+          "peak_rss": 170549248,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-030",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 42291,
+            "redacted_pixels": 56691,
+            "excess_pixels": 14400
+          },
+          "seconds": 1.459083499999906,
+          "peak_rss": 164634624,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-031",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 9065,
+            "covered_pixels": 9051,
+            "redacted_pixels": 13085,
+            "excess_pixels": 4034
+          },
+          "seconds": 1.340697800000271,
+          "peak_rss": 160051200,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-032",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 42291,
+            "redacted_pixels": 51774,
+            "excess_pixels": 9483
+          },
+          "seconds": 1.5156280000001061,
+          "peak_rss": 163864576,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-033",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 42291,
+            "redacted_pixels": 54180,
+            "excess_pixels": 11889
+          },
+          "seconds": 1.4332755000004909,
+          "peak_rss": 163782656,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-034",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40179,
+            "covered_pixels": 40179,
+            "redacted_pixels": 49952,
+            "excess_pixels": 9773
+          },
+          "seconds": 1.2918681999999535,
+          "peak_rss": 163737600,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-035",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 1.227543400000286,
+          "peak_rss": 163913728,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-036",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 44416,
+            "redacted_pixels": 54025,
+            "excess_pixels": 9609
+          },
+          "seconds": 1.2972710000003644,
+          "peak_rss": 164757504,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-037",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 44416,
+            "redacted_pixels": 54056,
+            "excess_pixels": 9640
+          },
+          "seconds": 2.9301044999992882,
+          "peak_rss": 176992256,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-038",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 81247,
+            "covered_pixels": 81247,
+            "redacted_pixels": 96950,
+            "excess_pixels": 15703
+          },
+          "seconds": 1.9300185000001875,
+          "peak_rss": 170635264,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-039",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 44416,
+            "redacted_pixels": 59395,
+            "excess_pixels": 14979
+          },
+          "seconds": 1.2598674999999275,
+          "peak_rss": 165015552,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-040",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 9579,
+            "covered_pixels": 9579,
+            "redacted_pixels": 13695,
+            "excess_pixels": 4116
+          },
+          "seconds": 1.160751800000071,
+          "peak_rss": 161177600,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-041",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 44292,
+            "redacted_pixels": 53766,
+            "excess_pixels": 9474
+          },
+          "seconds": 1.4420196999999462,
+          "peak_rss": 165269504,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-042",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 44341,
+            "redacted_pixels": 56336,
+            "excess_pixels": 11995
+          },
+          "seconds": 1.2551658000002135,
+          "peak_rss": 164175872,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-043",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 42279,
+            "covered_pixels": 42279,
+            "redacted_pixels": 52085,
+            "excess_pixels": 9806
+          },
+          "seconds": 1.4753951999991841,
+          "peak_rss": 164896768,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-044",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 1.2741661999998541,
+          "peak_rss": 164712448,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-045",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34705,
+            "redacted_pixels": 46675,
+            "excess_pixels": 11970
+          },
+          "seconds": 1.330653699999857,
+          "peak_rss": 165371904,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-046",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34639,
+            "redacted_pixels": 46535,
+            "excess_pixels": 11896
+          },
+          "seconds": 1.4354529000002003,
+          "peak_rss": 177729536,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-047",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 72803,
+            "covered_pixels": 72803,
+            "redacted_pixels": 86327,
+            "excess_pixels": 13524
+          },
+          "seconds": 1.6900512000001982,
+          "peak_rss": 170831872,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-048",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34683,
+            "redacted_pixels": 51811,
+            "excess_pixels": 17128
+          },
+          "seconds": 1.7596199999998134,
+          "peak_rss": 164876288,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-049",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 7619,
+            "covered_pixels": 7619,
+            "redacted_pixels": 11625,
+            "excess_pixels": 4006
+          },
+          "seconds": 1.5721983999992517,
+          "peak_rss": 161234944,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-050",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34639,
+            "redacted_pixels": 46491,
+            "excess_pixels": 11852
+          },
+          "seconds": 1.3858446000003823,
+          "peak_rss": 165347328,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-051",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34607,
+            "redacted_pixels": 44984,
+            "excess_pixels": 10377
+          },
+          "seconds": 1.219273499999872,
+          "peak_rss": 165404672,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-052",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 33052,
+            "covered_pixels": 33052,
+            "redacted_pixels": 41858,
+            "excess_pixels": 8806
+          },
+          "seconds": 1.2752676999998585,
+          "peak_rss": 165265408,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-053",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 1.2013860999995813,
+          "peak_rss": 165384192,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-054",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 45324,
+            "excess_pixels": 8988
+          },
+          "seconds": 1.2815181000005396,
+          "peak_rss": 165937152,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-055",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 45319,
+            "excess_pixels": 8983
+          },
+          "seconds": 3.04266860000007,
+          "peak_rss": 178958336,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-056",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 58070,
+            "covered_pixels": 58070,
+            "redacted_pixels": 69514,
+            "excess_pixels": 11444
+          },
+          "seconds": 1.6095361999996385,
+          "peak_rss": 171859968,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-057",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 50247,
+            "excess_pixels": 13911
+          },
+          "seconds": 1.3094416000003548,
+          "peak_rss": 165556224,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-058",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 8155,
+            "covered_pixels": 8155,
+            "redacted_pixels": 11437,
+            "excess_pixels": 3282
+          },
+          "seconds": 1.5131931999994777,
+          "peak_rss": 161030144,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-059",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 45227,
+            "excess_pixels": 8891
+          },
+          "seconds": 1.4467160999993212,
+          "peak_rss": 165888000,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-060",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 47546,
+            "excess_pixels": 11210
+          },
+          "seconds": 1.2899569000001065,
+          "peak_rss": 166141952,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-061",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34606,
+            "covered_pixels": 34406,
+            "redacted_pixels": 43338,
+            "excess_pixels": 8932
+          },
+          "seconds": 1.3839423999997962,
+          "peak_rss": 165842944,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-062",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 1.3545679999997446,
+          "peak_rss": 165707776,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-063",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 40130,
+            "redacted_pixels": 52802,
+            "excess_pixels": 12672
+          },
+          "seconds": 1.351767799999834,
+          "peak_rss": 166256640,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-064",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 40058,
+            "redacted_pixels": 49119,
+            "excess_pixels": 9061
+          },
+          "seconds": 2.9197062000002916,
+          "peak_rss": 178450432,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-065",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 72667,
+            "covered_pixels": 72667,
+            "redacted_pixels": 86580,
+            "excess_pixels": 13913
+          },
+          "seconds": 1.5937376000001677,
+          "peak_rss": 172417024,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-066",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 40130,
+            "redacted_pixels": 54268,
+            "excess_pixels": 14138
+          },
+          "seconds": 1.3559048999995866,
+          "peak_rss": 166092800,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-067",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 8894,
+            "covered_pixels": 8894,
+            "redacted_pixels": 12917,
+            "excess_pixels": 4023
+          },
+          "seconds": 1.544679499999802,
+          "peak_rss": 162504704,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-068",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 40130,
+            "redacted_pixels": 52755,
+            "excess_pixels": 12625
+          },
+          "seconds": 1.325969100000293,
+          "peak_rss": 166092800,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-069",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40130,
+            "covered_pixels": 40130,
+            "redacted_pixels": 50999,
+            "excess_pixels": 10869
+          },
+          "seconds": 1.605208799999673,
+          "peak_rss": 166866944,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-070",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 38138,
+            "covered_pixels": 38138,
+            "redacted_pixels": 47399,
+            "excess_pixels": 9261
+          },
+          "seconds": 1.2936945999999807,
+          "peak_rss": 165863424,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-071",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 1.3049109000003227,
+          "peak_rss": 166129664,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-072",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 42291,
+            "redacted_pixels": 51869,
+            "excess_pixels": 9578
+          },
+          "seconds": 1.430758099999366,
+          "peak_rss": 166477824,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-073",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 42291,
+            "redacted_pixels": 51834,
+            "excess_pixels": 9543
+          },
+          "seconds": 1.4213722000004054,
+          "peak_rss": 179130368,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-074",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 89241,
+            "covered_pixels": 89241,
+            "redacted_pixels": 102002,
+            "excess_pixels": 12761
+          },
+          "seconds": 1.878534899999977,
+          "peak_rss": 172810240,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-075",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 40416,
+            "redacted_pixels": 54628,
+            "excess_pixels": 14212
+          },
+          "seconds": 1.5446819999997388,
+          "peak_rss": 165580800,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-076",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 9051,
+            "covered_pixels": 9051,
+            "redacted_pixels": 13102,
+            "excess_pixels": 4051
+          },
+          "seconds": 1.2671182999993107,
+          "peak_rss": 162635776,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-077",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 42291,
+            "redacted_pixels": 51804,
+            "excess_pixels": 9513
+          },
+          "seconds": 1.489081200000328,
+          "peak_rss": 166408192,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-078",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 42291,
+            "covered_pixels": 42291,
+            "redacted_pixels": 54495,
+            "excess_pixels": 12204
+          },
+          "seconds": 1.6126248999999007,
+          "peak_rss": 166383616,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-079",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 40179,
+            "covered_pixels": 40083,
+            "redacted_pixels": 49640,
+            "excess_pixels": 9557
+          },
+          "seconds": 1.5214091999996526,
+          "peak_rss": 166330368,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-080",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 1.1491237999998702,
+          "peak_rss": 166662144,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-081",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 44292,
+            "redacted_pixels": 53803,
+            "excess_pixels": 9511
+          },
+          "seconds": 1.4991985000006025,
+          "peak_rss": 167038976,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-082",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 44416,
+            "redacted_pixels": 57809,
+            "excess_pixels": 13393
+          },
+          "seconds": 3.1754516000000876,
+          "peak_rss": 181686272,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-083",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 69944,
+            "covered_pixels": 69944,
+            "redacted_pixels": 85793,
+            "excess_pixels": 15849
+          },
+          "seconds": 1.8200640999993993,
+          "peak_rss": 173961216,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-084",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 44416,
+            "redacted_pixels": 58909,
+            "excess_pixels": 14493
+          },
+          "seconds": 1.4892657000000327,
+          "peak_rss": 167432192,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-085",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 9579,
+            "covered_pixels": 9579,
+            "redacted_pixels": 13695,
+            "excess_pixels": 4116
+          },
+          "seconds": 1.2719184000006862,
+          "peak_rss": 162738176,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-086",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 44416,
+            "redacted_pixels": 57772,
+            "excess_pixels": 13356
+          },
+          "seconds": 1.3229393999999957,
+          "peak_rss": 167096320,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-087",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 44416,
+            "covered_pixels": 44416,
+            "redacted_pixels": 56534,
+            "excess_pixels": 12118
+          },
+          "seconds": 1.5091032999998788,
+          "peak_rss": 167903232,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-088",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 42279,
+            "covered_pixels": 42279,
+            "redacted_pixels": 52116,
+            "excess_pixels": 9837
+          },
+          "seconds": 1.55957860000035,
+          "peak_rss": 167161856,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-089",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 1.3486266999998406,
+          "peak_rss": 167182336,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-090",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34705,
+            "redacted_pixels": 46675,
+            "excess_pixels": 11970
+          },
+          "seconds": 1.1989143999999214,
+          "peak_rss": 167153664,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-091",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34624,
+            "redacted_pixels": 43166,
+            "excess_pixels": 8542
+          },
+          "seconds": 2.9438273999994635,
+          "peak_rss": 181092352,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-092",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 63516,
+            "covered_pixels": 63516,
+            "redacted_pixels": 75415,
+            "excess_pixels": 11899
+          },
+          "seconds": 1.8698441999995339,
+          "peak_rss": 174407680,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-093",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34705,
+            "redacted_pixels": 48121,
+            "excess_pixels": 13416
+          },
+          "seconds": 1.3992001000005985,
+          "peak_rss": 166776832,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-094",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 7619,
+            "covered_pixels": 7619,
+            "redacted_pixels": 11644,
+            "excess_pixels": 4025
+          },
+          "seconds": 1.5841951000002155,
+          "peak_rss": 163508224,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-095",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34705,
+            "redacted_pixels": 46631,
+            "excess_pixels": 11926
+          },
+          "seconds": 1.427831499999229,
+          "peak_rss": 167727104,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-096",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34705,
+            "covered_pixels": 34705,
+            "redacted_pixels": 47984,
+            "excess_pixels": 13279
+          },
+          "seconds": 1.404265099999975,
+          "peak_rss": 167641088,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-097",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 33052,
+            "covered_pixels": 32986,
+            "redacted_pixels": 41718,
+            "excess_pixels": 8732
+          },
+          "seconds": 1.2845355999997992,
+          "peak_rss": 167669760,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-098",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 1.2022163000001456,
+          "peak_rss": 168005632,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-099",
+          "group": "normal",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 45291,
+            "excess_pixels": 8955
+          },
+          "seconds": 1.3212226000005103,
+          "peak_rss": 168181760,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-100",
+          "group": "rotated",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 45352,
+            "excess_pixels": 9016
+          },
+          "seconds": 1.2818610999993325,
+          "peak_rss": 181575680,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-101",
+          "group": "skewed",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 78539,
+            "covered_pixels": 78395,
+            "redacted_pixels": 90651,
+            "excess_pixels": 12256
+          },
+          "seconds": 1.9593969999996261,
+          "peak_rss": 175034368,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-102",
+          "group": "blurred",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 54115,
+            "excess_pixels": 17779
+          },
+          "seconds": 1.4257274000001416,
+          "peak_rss": 167202816,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-103",
+          "group": "low_resolution",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 8155,
+            "covered_pixels": 8155,
+            "redacted_pixels": 11418,
+            "excess_pixels": 3263
+          },
+          "seconds": 1.7616854999996576,
+          "peak_rss": 163921920,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-104",
+          "group": "low_contrast",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 45260,
+            "excess_pixels": 8924
+          },
+          "seconds": 1.440369500000088,
+          "peak_rss": 167821312,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-105",
+          "group": "jpeg",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 36336,
+            "covered_pixels": 36336,
+            "redacted_pixels": 47570,
+            "excess_pixels": 11234
+          },
+          "seconds": 1.3301416000003883,
+          "peak_rss": 167534592,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-106",
+          "group": "multiline",
+          "counts": {
+            "tckn": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 34606,
+            "covered_pixels": 34606,
+            "redacted_pixels": 43766,
+            "excess_pixels": 9160
+          },
+          "seconds": 1.2170233999995617,
+          "peak_rss": 167579648,
+          "ocr_error": false
+        },
+        {
+          "id": "evaluation-107",
+          "group": "negative",
+          "counts": {
+            "tckn": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "iban_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "phone_tr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "email": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "areas": {
+            "expected_pixels": 0,
+            "covered_pixels": 0,
+            "redacted_pixels": 0,
+            "excess_pixels": 0
+          },
+          "seconds": 1.2605677000001378,
+          "peak_rss": 167952384,
+          "ocr_error": false
+        }
+      ]
+    }
+  }
+}

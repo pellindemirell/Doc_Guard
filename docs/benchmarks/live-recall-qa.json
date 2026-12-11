@@ -1,0 +1,24 @@
+{
+  "deployment": "Community Cloud main deployment, before the address change",
+  "original_record_commit": "0f549604f594159f35664fb257ca86b21a1e3479",
+  "date": "2026-12-02T01:00:19.966997",
+  "status": "PASS",
+  "anonymous_contexts": 2,
+  "checks": [
+    "HTTPS strict certificate validation",
+    "branding shown by the deployed revision",
+    "synthetic selection",
+    "real OCR4 candidates (runtime requires tur+eng)",
+    "draw/move/resize/delete",
+    "approval gate",
+    "PNG download name",
+    "all output pixels",
+    "RGB/no metadata",
+    "no uploader",
+    "query cannot enable local mode"
+  ],
+  "limitation": "No second physical device; two independent anonymous contexts. Cloud Python3.14.10/PyArrow24 differs from local/CI3.13 pins; user approved rollout with disclosed difference.",
+  "context": "Post-approved-merge verification; same public app, no delete/redeployment.",
+  "verified_merge_commit": "d82d6529ff0d367ce470c75e9e3c6bf81d4329f7",
+  "deployment_evidence": "Cloud logs: GitHub main pull21:58:31 UTC, Updated app21:58:42; independent UI checks PASS at01:00:19 Europe/Istanbul."
+}

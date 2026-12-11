@@ -1,0 +1,68 @@
+{
+  "policy": "candidate-freeze.json stays the unchanged pre-registered record. The test checks frozen hashes directly except for reviewed UI/session amendments and exact DocGuard substitutions in the configuration and reporting files listed below. For those substitutions, the test matches either the original hash or a brand-neutral hash derived from the verified frozen source. Each amendment also records its current SHA-256, with CRLF normalized to LF. OCR, scoring, timeouts, dependencies, frozen images and measured results stay bound to the freeze.",
+  "amendments": [
+    {
+      "file": "app.py",
+      "frozen_sha256": "f0e1bb0ec68f12bd705a5589cd5076bf20845a8d92e307799086db97126da993",
+      "sha256": "88a4908bc154abbb512a1c4cd7df04b452069a3a268e0087469b7cb4e8b2a184",
+      "reason": "Clean Windows acceptance findings F2 and F4: Temizle remounts the uploader and sample selector with fresh keys. The analysis status keeps the original count and notes later edits. The DocGuard rename changes the title and download name. Mode selection and Tesseract settings are resolved in src.config and src.runtime. The analyze_document call is unchanged.",
+      "detection_output_affected": false
+    },
+    {
+      "file": "src/workflow.py",
+      "frozen_sha256": "96ed398efe3dd391939f4441be45e28d64ad5d509488c0b5371592057e750af7",
+      "sha256": "208755bed9a329aef0eac57098b985d11b8c14974dee80783e142fab75ea84bd",
+      "reason": "Finding F4: DocumentSession records the analysis candidate count and revision (mark_analyzed, edited_since_analysis). Detection parsing, revision, approval and export logic are unchanged.",
+      "detection_output_affected": false
+    },
+    {
+      "file": "src/ui/styles.py",
+      "frozen_sha256": "a6fe62bb59e967b9e6b3f03094fa61e02e94de27388fb964f1586e48c30ebc40",
+      "sha256": "7b917884af49f6965a815c2341efdaee3f0509d4ab8da423130a4fdb8d27279f",
+      "reason": "DocGuard wordmark text only.",
+      "detection_output_affected": false
+    },
+    {
+      "file": "src/ui/editor.py",
+      "frozen_sha256": "4fde85212e5ecaa4c7df692f287308291010ef5b40aa9934e9b960b6106d1809",
+      "sha256": "cdcadf792c5ff4ca6cb1eebe03aa53fd4286e5e19e499473570edd4e808420ca",
+      "reason": "DocGuard Streamlit component name. Editor behavior is unchanged.",
+      "detection_output_affected": false
+    },
+    {
+      "file": "src/__init__.py",
+      "frozen_sha256": "603430da2a429d567719b88e6217bdee3c547bf0bcff24f3c730e6d25629dc87",
+      "sha256": "2acd99f43cff582190e78154f1963af2e991b9588b3c1489f5864d4aae78bdec",
+      "reason": "DocGuard spelling in the package docstring only.",
+      "detection_output_affected": false
+    },
+    {
+      "file": "src/config.py",
+      "frozen_sha256": "70ca5efbae7da362184d9dc94724dff9b6130f85ef5f23fb2eed14091796c9d4",
+      "sha256": "c7d019e5ba1bd51d9abce56d6885c7e847e0eba21f5f2ecb8e4b4e44e23a0b4d",
+      "reason": "Read DOCGUARD_MODE. Only the exact local value enables uploads. Limits and OCR timeout are unchanged.",
+      "detection_output_affected": false
+    },
+    {
+      "file": "src/runtime.py",
+      "frozen_sha256": "bb56696aa46b247724ddfac6609a7fe4549e2c8b608aea7ea1b0ca018922fd27",
+      "sha256": "6e15ded526345a20b8b14503be326d65399ec12444359ac7f92199f3f5fdcd46",
+      "reason": "Read DOCGUARD_TESSERACT_CMD or use PATH. Runtime validation, required languages and OCR settings are unchanged.",
+      "detection_output_affected": false
+    },
+    {
+      "file": "scripts/benchmark_recall.py",
+      "frozen_sha256": "2182abb5f587231b356746ed64204a7301b9996c1585d392fcd990f90c01bd2d",
+      "sha256": "191bfc4b0a96915b6e1dbce3bd34109778a0e869e1bd3636d4ce6845f77d27dd",
+      "reason": "DocGuard name in the module description. Dataset lock, one-shot gate, profiles and measurement code are unchanged.",
+      "detection_output_affected": false
+    },
+    {
+      "file": "scripts/evaluate.py",
+      "frozen_sha256": "a9360a89bb306214366c712d6c1246b94f55da843d45e41e03fa5ca35639fa35",
+      "sha256": "07b513ccd262b83a8dba712281ff6395b5ceb3f96ddcb6b64d2d75e55ca2af05",
+      "reason": "DocGuard name in the generated Markdown heading. Inputs, scoring and report data are unchanged.",
+      "detection_output_affected": false
+    }
+  ]
+}

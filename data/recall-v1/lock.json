@@ -1,0 +1,6 @@
+{
+  "manifest_sha256": "0903b745e2ae7fe5000e4c7af7442380e106356be6b038909ac9a98091e08db2",
+  "development_documents": 36,
+  "evaluation_documents": 108,
+  "policy": "Family-disjoint, locked before optimization. Evaluation only after candidate freeze."
+}
